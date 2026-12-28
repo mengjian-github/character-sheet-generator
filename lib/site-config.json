@@ -6,558 +6,255 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Character Sheet Generator — Free Ref Sheet Maker, No Upload",
-    "description": "Character Sheet Generator turns your local art into a free 3000×2000 reference sheet. No login, no uploads, no watermark. Arrange views, swatches and notes.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Home",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "f675317646c3c612dff7aa052fd401c6225f321f425618e435e6126d2a1ac3a2",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:d3ecb2ad8f18c4a34c150edb8d2721d99e8ece11d72b9510cc250b3dc51d839b",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact Character Sheet Generator",
-    "description": "Send a message to Character Sheet Generator about a local export problem, a sheet layout issue, privacy, or an idea for the tool.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "8580e96ae4dfc70248697a9710fd8d28ff8b87ff3e01104e0209837881d2dd42",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:7871abaec735bf814475fa5bf8312195627031cf65132f8f2502624bc30643d7",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy — Character Sheet Generator",
-    "description": "How Character Sheet Generator keeps your art, notes, and palette local in your browser, and what personal data a contact form message sends.",
-    "index": true,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "762757cb8e00ad871522cc1e352e78ad99ab4966ad435bbed8135e3e14931a3d",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:57fe3745ecf2997e1f476b81e4ff98acfb9d4327727222123dd14d46d4f68e1a",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Use — Character Sheet Generator",
-    "description": "The terms for using Character Sheet Generator: your rights to your art, local file responsibility, acceptable use, and the limits of a free browser tool.",
-    "index": true,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "30951a3b32544816f18a8ec42879980be02ff2381b6ae8246eac6b94d031b2dd",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:0cd041a3b035041d9702e1d51a4a4892f29b8ded0948887f22f62c94ea2c1a3d",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Policy — Character Sheet Generator",
-    "description": "How Character Sheet Generator uses (and avoids) cookies, why your artboard projects live in local files instead, and how to clear browser data.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookie Policy — Character Sheet Generator",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ece49043c865457aff9ec956c46dc913a7aabe6293ead6194927e905b99a7ed7",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:6d9bf1cdb14f5fd12437a35aa8ae8fef37bfa6ecfa440696dce2589d7805eeb1",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Character Sheet Generator — Free Ref Sheet Maker, No Upload",
+      "description": "Character Sheet Generator turns your local art into a free 3000×2000 reference sheet. No login, no uploads, no watermark. Arrange views, swatches and notes.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Home",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "f675317646c3c612dff7aa052fd401c6225f321f425618e435e6126d2a1ac3a2",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:d3ecb2ad8f18c4a34c150edb8d2721d99e8ece11d72b9510cc250b3dc51d839b",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Character Sheet Generator",
+      "description": "Send a message to Character Sheet Generator about a local export problem, a sheet layout issue, privacy, or an idea for the tool.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "8580e96ae4dfc70248697a9710fd8d28ff8b87ff3e01104e0209837881d2dd42",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:7871abaec735bf814475fa5bf8312195627031cf65132f8f2502624bc30643d7",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy — Character Sheet Generator",
+      "description": "How Character Sheet Generator keeps your art, notes, and palette local in your browser, and what personal data a contact form message sends.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "762757cb8e00ad871522cc1e352e78ad99ab4966ad435bbed8135e3e14931a3d",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:57fe3745ecf2997e1f476b81e4ff98acfb9d4327727222123dd14d46d4f68e1a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use — Character Sheet Generator",
+      "description": "The terms for using Character Sheet Generator: your rights to your art, local file responsibility, acceptable use, and the limits of a free browser tool.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "30951a3b32544816f18a8ec42879980be02ff2381b6ae8246eac6b94d031b2dd",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:0cd041a3b035041d9702e1d51a4a4892f29b8ded0948887f22f62c94ea2c1a3d",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy — Character Sheet Generator",
+      "description": "How Character Sheet Generator uses (and avoids) cookies, why your artboard projects live in local files instead, and how to clear browser data.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy — Character Sheet Generator",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ece49043c865457aff9ec956c46dc913a7aabe6293ead6194927e905b99a7ed7",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:6d9bf1cdb14f5fd12437a35aa8ae8fef37bfa6ecfa440696dce2589d7805eeb1",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    }
+  ],
   "nav": [
-  {
-    "label": "Home",
-    "href": "/"
-  }
-],
+    {
+      "label": "Home",
+      "href": "/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#dff0e8",
-  "surface": "#fffdf6",
-  "text": "#172622",
-  "accent": "#c9301c",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "Editor-first studio bench: one continuous celadon colour fie",
-  "navigationModel": "Conventional header: original square mark and 'Character She",
-  "heroComposition": "On the home and tool pages, one compact H1 on the celadon fi",
-  "radiusFamily": "Workbench and large tonal bands 16px, drop wells and panels",
-  "buttonGeometry": "Primary button: 50px tall solid coral #C9301C fill, 2px #C93",
-  "surfaceTreatment": "Flat colour steps only: celadon ground #DFF0E8 → cream workb",
-  "backgroundTexture": "No texture on page grounds. Inside the artboard only, code-d",
-  "dataDisplay": "The answer is the rendered sheet itself, shown large on the",
-  "iconLanguage": "20px grid with 2px rounded-stroke ink icons used only for fu",
-  "sectionSequence": [
-    "one-line-tool-title",
-    "working-artboard-and-inspector-workbench",
-    "live-status-line-and-opening-short-answer",
-    "editor-guide-steps",
-    "five-beat-turnaround-method-beside-colour-chip-study",
-    "privacy-band",
-    "export-checks-beside-questions",
-    "single-closing-verb-to-the-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "Press and hover answer in 120ms through a solid fill or 2px",
-    "Newly placed or replaced artwork settles in 180ms (opacity p",
-    "Export encoding fills one progress bar with a stage label in"
-  ],
-  "typeScale": 1.28,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 68,
-  "maxWidth": 1280,
-  "colors": {
     "background": "#dff0e8",
     "surface": "#fffdf6",
     "text": "#172622",
     "accent": "#c9301c",
-    "secondary": "#165b4e",
-    "gradient": {
-      "angle": 195,
-      "from": "#dcd9d0",
-      "to": "#d8b6ab"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "Editor-first studio bench: one continuous celadon colour fie",
+    "navigationModel": "Conventional header: original square mark and 'Character She",
+    "heroComposition": "On the home and tool pages, one compact H1 on the celadon fi",
+    "radiusFamily": "Workbench and large tonal bands 16px, drop wells and panels",
+    "buttonGeometry": "Primary button: 50px tall solid coral #C9301C fill, 2px #C93",
+    "surfaceTreatment": "Flat colour steps only: celadon ground #DFF0E8 → cream workb",
+    "backgroundTexture": "No texture on page grounds. Inside the artboard only, code-d",
+    "dataDisplay": "The answer is the rendered sheet itself, shown large on the",
+    "iconLanguage": "20px grid with 2px rounded-stroke ink icons used only for fu",
+    "sectionSequence": [
+      "one-line-tool-title",
+      "working-artboard-and-inspector-workbench",
+      "live-status-line-and-opening-short-answer",
+      "editor-guide-steps",
+      "five-beat-turnaround-method-beside-colour-chip-study",
+      "privacy-band",
+      "export-checks-beside-questions",
+      "single-closing-verb-to-the-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "Press and hover answer in 120ms through a solid fill or 2px",
+      "Newly placed or replaced artwork settles in 180ms (opacity p",
+      "Export encoding fills one progress bar with a stage label in"
+    ],
+    "typeScale": 1.28,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 68,
+    "maxWidth": 1280,
+    "colors": {
+      "background": "#dff0e8",
+      "surface": "#fffdf6",
+      "text": "#172622",
+      "accent": "#c9301c",
+      "secondary": "#165b4e",
+      "gradient": {
+        "angle": 195,
+        "from": "#dcd9d0",
+        "to": "#d8b6ab"
+      },
+      "font": "'Public Sans', system-ui, sans-serif",
+      "headingFont": "'IBM Plex Sans', system-ui, sans-serif"
     },
-    "font": "'Public Sans', system-ui, sans-serif",
-    "headingFont": "'IBM Plex Sans', system-ui, sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "One compact IBM Plex Sans 600 H1 at the left content edge on",
-    "tool": "One bounded cream workbench (#FFFDF6, 2px #165B4E border, 16",
-    "cards": "Unframed definition rows on plain ground or the #CFE7DC priv",
-    "steps": "Plain numerals at body size in deep teal #165B4E (not zero-p",
-    "statusStrip": "One live role=status sentence at the workbench foot; muted i",
-    "actions": "Deep ink #172622 closing band with a single underlined white",
-    "form": "One cream card with fields of one family (white fill, 2px #4",
-    "input": "Text input: white #FFFFFF fill, 2px solid #46635A border, 10",
-    "select": "Select (dropdown): same family as text input — white #FFFFFF",
-    "media": "Column-width unframed figure with 12px corner radius, no bor",
-    "primary": "Primary button: 50px min-height, solid coral #C9301C backgro",
-    "secondary": "Secondary button: 46px min-height, cream #FFFDF6 (or white #"
-  },
-  "aestheticDirection": "celadon model sheet",
-  "customDialect": {
-    "space": {
-      "related": 0.95,
-      "group": 1.05,
-      "section": 1.05
+    "variantDefaults": {
+      "hero": "One compact IBM Plex Sans 600 H1 at the left content edge on",
+      "tool": "One bounded cream workbench (#FFFDF6, 2px #165B4E border, 16",
+      "cards": "Unframed definition rows on plain ground or the #CFE7DC priv",
+      "steps": "Plain numerals at body size in deep teal #165B4E (not zero-p",
+      "statusStrip": "One live role=status sentence at the workbench foot; muted i",
+      "actions": "Deep ink #172622 closing band with a single underlined white",
+      "form": "One cream card with fields of one family (white fill, 2px #4",
+      "input": "Text input: white #FFFFFF fill, 2px solid #46635A border, 10",
+      "select": "Select (dropdown): same family as text input — white #FFFFFF",
+      "media": "Column-width unframed figure with 12px corner radius, no bor",
+      "primary": "Primary button: 50px min-height, solid coral #C9301C backgro",
+      "secondary": "Secondary button: 46px min-height, cream #FFFDF6 (or white #"
     },
-    "displayFloorBoost": 1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.5,
-      "distance": 0.6,
-      "ease": "cubic-bezier(0.2,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "Every angle you drew, on one board.",
-    "lede": "Arrange your own front, side, back and expression drawings with palette chips and notes, then export a 3000×2000 PNG locally in your browser."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "celadon model sheet",
+    "customDialect": {
+      "space": {
+        "related": 0.95,
+        "group": 1.05,
+        "section": 1.05
       },
-      {
-        "type": "group",
-        "variant": "Celadon-mint stage field (#DFF0E8) running unbroken from und",
-        "children": [
-          {
-            "type": "hero",
-            "variant": "one compact left-aligned H1 naming the tool once; nothing ab",
-            "emphasis": "lead"
-          },
-          {
-            "type": "tool",
-            "variant": "One bounded cream workbench (#FFFDF6, 2px #165B4E edge, 16px",
-            "emphasis": "lead",
-            "capability": "character-sheet-editor",
-            "motion": "Image placement eases opacity and scale from 0.98 to 1 in 18"
-          },
-          {
-            "type": "statusStrip",
-            "variant": "One live role=status sentence flush with the workbench botto",
-            "label": "Live editor and export status"
-          }
-        ]
-      },
-      {
-        "type": "prose",
-        "variant": "Opening short answer plus its three underlined text links (S",
-        "emphasis": "normal"
-      },
-      {
-        "type": "row",
-        "variant": "Editor guide pair with left sticky section introduction and",
-        "children": [
-          {
-            "type": "group",
-            "span": 4,
-            "sticky": true,
-            "children": [
-              {
-                "type": "prose",
-                "variant": "Section heading and short lead only on the left column",
-                "source": "tool"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "The five editor tasks as plain text-size numerals in deep te",
-                "source": "tool",
-                "collapse": "stack"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "row",
-        "variant": "Turnaround method beside the planned colour-chip study figur",
-        "children": [
-          {
-            "type": "group",
-            "span": 8,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "Five method beats from the section list, heading and intro a",
-                "source": "how-it-works",
-                "collapse": "stack"
-              }
-            ]
-          },
-          {
-            "type": "aside",
-            "span": 4,
-            "children": [
-              {
-                "type": "media",
-                "variant": "Column-width unframed colour-chip study figure with small ca",
-                "source": "how-it-works",
-                "collapse": "stack"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "cards",
-        "variant": "Privacy section on a slightly deeper mint tone step (#CFE7DC",
-        "source": "privacy"
-      },
-      {
-        "type": "row",
-        "variant": "Export checks beside reader questions, one shared left edge",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "steps",
-                "variant": "Four pre-export checks as quiet checklist rows with small co",
-                "source": "export-checks"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "faq",
-                "variant": "Single-column native disclosure rows with question above ans"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "actions",
-        "variant": "Deep ink (#172622) closing band across the content width car",
-        "label": "Export PNG"
-      },
-      {
-        "type": "footer"
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.5,
+        "distance": 0.6,
+        "ease": "cubic-bezier(0.2,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "One compact page H1 on the celadon stage field, with the ope"
-        },
-        {
-          "type": "cards",
-          "variant": "Four unframed guidance rows naming what to include in each k",
-          "source": "what-to-write-about"
-        },
-        {
-          "type": "row",
-          "variant": "Two balanced reading columns on a quiet tone step",
-          "children": [
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "Plain readable prose with inline Privacy link",
-                  "source": "how-replies-work"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "Plain readable prose with its single statement of free and a",
-                  "source": "what-we-cannot-help-with"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Every angle you drew, on one board.",
+      "lede": "Arrange your own front, side, back and expression drawings with palette chips and notes, then export a 3000×2000 PNG locally in your browser."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "Compact document H1 on the celadon stage, followed immediate"
-        },
-        {
-          "type": "prose",
-          "variant": "Readable measure-limited legal prose with a clear section he",
-          "source": "local-tool-data"
-        },
-        {
-          "type": "prose",
-          "variant": "Readable prose on the quiet mint tone step, inline Cookies l",
-          "source": "browser-storage-and-tracking"
-        },
-        {
-          "type": "prose",
-          "variant": "Readable prose with inline Contact and home editor links pre",
-          "source": "contact-messages"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "Compact document H1 on the celadon stage, opening scope para"
-        },
-        {
-          "type": "prose",
-          "variant": "Readable measure-limited terms prose with strong section hea",
-          "source": "your-content-and-exports"
-        },
-        {
-          "type": "row",
-          "variant": "Two adjacent terms clauses with generous separation and iden",
-          "children": [
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "Readable terms prose",
-                  "source": "acceptable-use-and-availability"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "Readable terms prose",
-                  "source": "disclaimers-and-liability"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "prose",
-          "variant": "Final terms clause with its Contact, Privacy and home editor",
-          "source": "changes-and-questions"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "Compact document H1 on the celadon stage, short opening para"
-        },
-        {
-          "type": "prose",
-          "variant": "Readable legal prose explaining local project files versus b",
-          "source": "cookies-and-local-storage"
-        },
-        {
-          "type": "prose",
-          "variant": "Readable legal prose with its inline Contact, Privacy and ho",
-          "source": "managing-cookies"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -694,287 +391,614 @@
         }
       ]
     }
-  }
-},
-  "capabilities": [],
-  "toolSpecs": [
-  {
-    "id": "character-sheet-editor",
-    "title": "Character Sheet Editor",
-    "jtbd": "Place the visitor's local PNG, JPEG or WebP images into named view slots on a 3000×2000 artboard, fit each without stretching, then export a PNG with the name, traits, hex palette swatches and notes and no editor chrome or watermark.",
-    "inputs": [
-      {
-        "id": "preset",
-        "kind": "select",
-        "label": "Template preset",
-        "help": "Quiet preset switcher at the workbench top left rendered as select id='preset'; switching templates keeps all placed art, view labels, character name, traits, notes and swatches. Default is OC profile",
-        "options": [
+  },
+  "routeCompositions": {
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
           {
-            "value": "oc-profile",
-            "label": "OC profile"
+            "type": "nav"
           },
           {
-            "value": "turnaround",
-            "label": "Three-view turnaround"
+            "type": "hero",
+            "variant": "One compact page H1 on the celadon stage field, with the ope"
           },
           {
-            "value": "expression-sheet",
-            "label": "Expression sheet"
+            "type": "cards",
+            "variant": "Four unframed guidance rows naming what to include in each k",
+            "source": "what-to-write-about"
+          },
+          {
+            "type": "row",
+            "variant": "Two balanced reading columns on a quiet tone step",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "Plain readable prose with inline Privacy link",
+                    "source": "how-replies-work"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "Plain readable prose with its single statement of free and a",
+                    "source": "what-we-cannot-help-with"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
           }
         ]
-      },
-      {
-        "id": "images",
-        "kind": "file",
-        "label": "Slot images (PNG, JPEG or WebP)",
-        "help": "Rendered as input id='slot-images' type='file' multiple accept='image/png,image/jpeg,image/webp'. Multiple chosen or dropped files fill the visible empty slots in order (Front, Profile/Side, Back, the",
-        "required": true,
-        "multiple": true,
-        "typical": {
-          "kind": "photo",
-          "profile": "Artist-exported character turnaround views or expression drawings as PNG, JPEG or WebP, transparent or plain backgrounds, 800–3000 px tall and about 0.2–5 MB each, single file up to 25 MB."
-        }
-      },
-      {
-        "id": "name",
-        "kind": "text",
-        "label": "Character name",
-        "help": "Artboard nameplate text input with id 'name'; live preview also mirrors the current value in [data-tool-output] prefixed with 'Name: '. Start blank clears it to empty; Try sample fills 'Pip'."
-      },
-      {
-        "id": "traits",
-        "kind": "text",
-        "label": "Traits",
-        "help": "Short identifying details such as hair, coat and accessories (input id 'traits'); wraps inside the artboard label box without overlapping art and appears in [data-tool-output]."
-      },
-      {
-        "id": "notes",
-        "kind": "text",
-        "label": "Notes",
-        "help": "Longer visual notes (placement, asymmetry, material cues; textarea id 'notes'); long text automatically steps down in size and wraps on the artboard and appears in [data-tool-output].",
-        "multiline": true
-      },
-      {
-        "id": "swatches",
-        "kind": "text",
-        "label": "Palette HEX codes",
-        "help": "Comma- or space-separated 6-digit HEX values populate the editable swatch chips (input id 'swatches'); each chip also has an individual HEX text input with a colour swatch beside it. Invalid values ma",
-        "placeholder": "#79D8B2, #F28C28, #243746"
       }
-    ],
-    "output": {
-      "label": "Live 3000×2000 reference sheet and PNG export",
-      "description": "The live artboard is an HTML canvas [data-artboard] with internal pixel dimensions 3000×2000 and a proportional on-screen preview; only artwork, labels, swatches and notes draw on it, never selection"
     },
-    "acceptance": [
-      {
-        "id": "local-png-and-metadata-export",
-        "given": {
-          "preset": "turnaround",
-          "name": "Mira Rainline",
-          "traits": "Mint bob, orange raincoat",
-          "notes": "Brass bell on left handlebar.",
-          "swatches": "#79D8B2, #F28C28"
-        },
-        "expect": [
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
           {
-            "kind": "contains",
-            "value": "3000×2000"
+            "type": "nav"
           },
           {
-            "kind": "contains",
-            "value": "Mira Rainline"
+            "type": "hero",
+            "variant": "Compact document H1 on the celadon stage, followed immediate"
           },
           {
-            "kind": "contains",
-            "value": "#79D8B2"
+            "type": "prose",
+            "variant": "Readable measure-limited legal prose with a clear section he",
+            "source": "local-tool-data"
+          },
+          {
+            "type": "prose",
+            "variant": "Readable prose on the quiet mint tone step, inline Cookies l",
+            "source": "browser-storage-and-tracking"
+          },
+          {
+            "type": "prose",
+            "variant": "Readable prose with inline Contact and home editor links pre",
+            "source": "contact-messages"
+          },
+          {
+            "type": "footer"
           }
-        ],
-        "files": {
-          "images": {
-            "name": "mira-front.png",
-            "mimeType": "image/png",
-            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
-          }
-        },
-        "expectedState": "success"
-      },
-      {
-        "id": "editable-courier-sample-export",
-        "given": {},
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "Try sample"
-          },
-          {
-            "do": "assert-count",
-            "target": "[data-slot][data-filled=true]",
-            "min": 3
-          },
-          {
-            "do": "expect-canvas-change"
-          },
-          {
-            "do": "download",
-            "target": "Export PNG",
-            "type": "png"
-          }
-        ],
-        "expectedState": "success"
-      },
-      {
-        "id": "three-local-images-fit-and-expor",
-        "given": {
-          "preset": "turnaround",
-          "name": "Three View Check"
-        },
-        "expect": [],
-        "actions": [
-          {
-            "do": "upload",
-            "target": "#slot-images",
-            "fixture": "image-png",
-            "count": 3
-          },
-          {
-            "do": "assert-count",
-            "target": "[data-slot][data-filled=true]",
-            "min": 3
-          },
-          {
-            "do": "expect-canvas-change"
-          },
-          {
-            "do": "download",
-            "target": "Export PNG",
-            "type": "png"
-          }
-        ],
-        "expectedState": "success"
-      },
-      {
-        "id": "start-blank-clears-loaded-art",
-        "given": {},
-        "expect": [],
-        "actions": [
-          {
-            "do": "upload",
-            "target": "#slot-images",
-            "fixture": "image-png",
-            "count": 1
-          },
-          {
-            "do": "assert-count",
-            "target": "[data-slot][data-filled=true]",
-            "min": 1
-          },
-          {
-            "do": "click",
-            "target": "Start blank"
-          },
-          {
-            "do": "assert-count",
-            "target": "[data-slot][data-filled=true]",
-            "min": 0,
-            "max": 0
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "3000×2000"
-          }
-        ],
-        "expectedState": "success"
-      },
-      {
-        "id": "unsupported-file-rejected-cleanl",
-        "given": {},
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "PNG, JPEG or WebP"
-          }
-        ],
-        "actions": [
-          {
-            "do": "upload",
-            "target": "#slot-images",
-            "fixture": "text-csv",
-            "count": 1
-          },
-          {
-            "do": "assert-text",
-            "target": "#tool-status",
-            "contains": "PNG, JPEG or WebP"
-          },
-          {
-            "do": "assert-count",
-            "target": "[data-slot][data-filled=true]",
-            "min": 0,
-            "max": 0
-          }
-        ],
-        "expectedState": "error"
+        ]
       }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "Compact document H1 on the celadon stage, opening scope para"
+          },
+          {
+            "type": "prose",
+            "variant": "Readable measure-limited terms prose with strong section hea",
+            "source": "your-content-and-exports"
+          },
+          {
+            "type": "row",
+            "variant": "Two adjacent terms clauses with generous separation and iden",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "Readable terms prose",
+                    "source": "acceptable-use-and-availability"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "Readable terms prose",
+                    "source": "disclaimers-and-liability"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "Final terms clause with its Contact, Privacy and home editor",
+            "source": "changes-and-questions"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "Compact document H1 on the celadon stage, short opening para"
+          },
+          {
+            "type": "prose",
+            "variant": "Readable legal prose explaining local project files versus b",
+            "source": "cookies-and-local-storage"
+          },
+          {
+            "type": "prose",
+            "variant": "Readable legal prose with its inline Contact, Privacy and ho",
+            "source": "managing-cookies"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "group",
+            "variant": "Celadon-mint stage field (#DFF0E8) running unbroken from und",
+            "children": [
+              {
+                "type": "hero",
+                "variant": "one compact left-aligned H1 naming the tool once; nothing ab",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "One bounded cream workbench (#FFFDF6, 2px #165B4E edge, 16px",
+                "emphasis": "lead",
+                "capability": "character-sheet-editor",
+                "motion": "Image placement eases opacity and scale from 0.98 to 1 in 18"
+              },
+              {
+                "type": "statusStrip",
+                "variant": "One live role=status sentence flush with the workbench botto",
+                "label": "Live editor and export status"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "Opening short answer plus its three underlined text links (S",
+            "emphasis": "normal"
+          },
+          {
+            "type": "row",
+            "variant": "Editor guide pair with left sticky section introduction and",
+            "children": [
+              {
+                "type": "group",
+                "span": 4,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "Section heading and short lead only on the left column",
+                    "source": "tool"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "The five editor tasks as plain text-size numerals in deep te",
+                    "source": "tool",
+                    "collapse": "stack"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "variant": "Turnaround method beside the planned colour-chip study figur",
+            "children": [
+              {
+                "type": "group",
+                "span": 8,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "Five method beats from the section list, heading and intro a",
+                    "source": "how-it-works",
+                    "collapse": "stack"
+                  }
+                ]
+              },
+              {
+                "type": "aside",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "Column-width unframed colour-chip study figure with small ca",
+                    "source": "how-it-works",
+                    "collapse": "stack"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "cards",
+            "variant": "Privacy section on a slightly deeper mint tone step (#CFE7DC",
+            "source": "privacy"
+          },
+          {
+            "type": "row",
+            "variant": "Export checks beside reader questions, one shared left edge",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "Four pre-export checks as quiet checklist rows with small co",
+                    "source": "export-checks"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "faq",
+                    "variant": "Single-column native disclosure rows with question above ans"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "Deep ink (#172622) closing band across the content width car",
+            "label": "Export PNG"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "character-sheet-editor",
+      "title": "Character Sheet Editor",
+      "jtbd": "Place the visitor's local PNG, JPEG or WebP images into named view slots on a 3000×2000 artboard, fit each without stretching, then export a PNG with the name, traits, hex palette swatches and notes and no editor chrome or watermark.",
+      "inputs": [
+        {
+          "id": "preset",
+          "kind": "select",
+          "label": "Template preset",
+          "help": "Quiet preset switcher at the workbench top left rendered as select id='preset'; switching templates keeps all placed art, view labels, character name, traits, notes and swatches. Default is OC profile",
+          "options": [
+            {
+              "value": "oc-profile",
+              "label": "OC profile"
+            },
+            {
+              "value": "turnaround",
+              "label": "Three-view turnaround"
+            },
+            {
+              "value": "expression-sheet",
+              "label": "Expression sheet"
+            }
+          ]
+        },
+        {
+          "id": "images",
+          "kind": "file",
+          "label": "Slot images (PNG, JPEG or WebP)",
+          "help": "Rendered as input id='slot-images' type='file' multiple accept='image/png,image/jpeg,image/webp'. Multiple chosen or dropped files fill the visible empty slots in order (Front, Profile/Side, Back, the",
+          "required": true,
+          "multiple": true,
+          "typical": {
+            "kind": "photo",
+            "profile": "Artist-exported character turnaround views or expression drawings as PNG, JPEG or WebP, transparent or plain backgrounds, 800–3000 px tall and about 0.2–5 MB each, single file up to 25 MB."
+          }
+        },
+        {
+          "id": "name",
+          "kind": "text",
+          "label": "Character name",
+          "help": "Artboard nameplate text input with id 'name'; live preview also mirrors the current value in [data-tool-output] prefixed with 'Name: '. Start blank clears it to empty; Try sample fills 'Pip'."
+        },
+        {
+          "id": "traits",
+          "kind": "text",
+          "label": "Traits",
+          "help": "Short identifying details such as hair, coat and accessories (input id 'traits'); wraps inside the artboard label box without overlapping art and appears in [data-tool-output]."
+        },
+        {
+          "id": "notes",
+          "kind": "text",
+          "label": "Notes",
+          "help": "Longer visual notes (placement, asymmetry, material cues; textarea id 'notes'); long text automatically steps down in size and wraps on the artboard and appears in [data-tool-output].",
+          "multiline": true
+        },
+        {
+          "id": "swatches",
+          "kind": "text",
+          "label": "Palette HEX codes",
+          "help": "Comma- or space-separated 6-digit HEX values populate the editable swatch chips (input id 'swatches'); each chip also has an individual HEX text input with a colour swatch beside it. Invalid values ma",
+          "placeholder": "#79D8B2, #F28C28, #243746"
+        }
+      ],
+      "output": {
+        "label": "Live 3000×2000 reference sheet and PNG export",
+        "description": "The live artboard is an HTML canvas [data-artboard] with internal pixel dimensions 3000×2000 and a proportional on-screen preview; only artwork, labels, swatches and notes draw on it, never selection"
+      },
+      "acceptance": [
+        {
+          "id": "local-png-and-metadata-export",
+          "given": {
+            "preset": "turnaround",
+            "name": "Mira Rainline",
+            "traits": "Mint bob, orange raincoat",
+            "notes": "Brass bell on left handlebar.",
+            "swatches": "#79D8B2, #F28C28"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "3000×2000"
+            },
+            {
+              "kind": "contains",
+              "value": "Mira Rainline"
+            },
+            {
+              "kind": "contains",
+              "value": "#79D8B2"
+            }
+          ],
+          "files": {
+            "images": {
+              "name": "mira-front.png",
+              "mimeType": "image/png",
+              "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=="
+            }
+          },
+          "expectedState": "success"
+        },
+        {
+          "id": "editable-courier-sample-export",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "Try sample"
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-slot][data-filled=true]",
+              "min": 3
+            },
+            {
+              "do": "expect-canvas-change"
+            },
+            {
+              "do": "download",
+              "target": "Export PNG",
+              "type": "png"
+            }
+          ],
+          "expectedState": "success"
+        },
+        {
+          "id": "three-local-images-fit-and-expor",
+          "given": {
+            "preset": "turnaround",
+            "name": "Three View Check"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "upload",
+              "target": "#slot-images",
+              "fixture": "image-png",
+              "count": 3
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-slot][data-filled=true]",
+              "min": 3
+            },
+            {
+              "do": "expect-canvas-change"
+            },
+            {
+              "do": "download",
+              "target": "Export PNG",
+              "type": "png"
+            }
+          ],
+          "expectedState": "success"
+        },
+        {
+          "id": "start-blank-clears-loaded-art",
+          "given": {},
+          "expect": [],
+          "actions": [
+            {
+              "do": "upload",
+              "target": "#slot-images",
+              "fixture": "image-png",
+              "count": 1
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-slot][data-filled=true]",
+              "min": 1
+            },
+            {
+              "do": "click",
+              "target": "Start blank"
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-slot][data-filled=true]",
+              "min": 0,
+              "max": 0
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "3000×2000"
+            }
+          ],
+          "expectedState": "success"
+        },
+        {
+          "id": "unsupported-file-rejected-cleanl",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "PNG, JPEG or WebP"
+            }
+          ],
+          "actions": [
+            {
+              "do": "upload",
+              "target": "#slot-images",
+              "fixture": "text-csv",
+              "count": 1
+            },
+            {
+              "do": "assert-text",
+              "target": "#tool-status",
+              "contains": "PNG, JPEG or WebP"
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-slot][data-filled=true]",
+              "min": 0,
+              "max": 0
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "All images are read locally with browser File/URL APIs, drawn on a local canvas and encoded locally. Art, notes, palette values and project files never leave the browser tab and never enter URLs, anal"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Place the visitor's local PNG, JPEG or WebP images into named view slots on a 3000×2000 artboard, fit each without stretching, then export a PNG with the name, traits, hex palette swatches and notes and no editor chrome or watermark."
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "All images are read locally with browser File/URL APIs, drawn on a local canvas and encoded locally. Art, notes, palette values and project files never leave the browser tab and never enter URLs, anal"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Place the visitor's local PNG, JPEG or WebP images into named view slots on a 3000×2000 artboard, fit each without stretching, then export a PNG with the name, traits, hex palette swatches and notes and no editor chrome or watermark."],"requiresAuth":false,"requiresBilling":false},
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "a9d0c6bf60726b429dcec15eff300de7a3d9aede652cce50f07c4c5eb5a5665b",
   "assetPlan": [],
   "recipeCss": ":root{--background:#DFF0E8;--surface:#FFFDF6;--surface-alt:#EDF5F0;--text:#172622;--accent:#C9301C;--accent-hover:#AD2616;--accent-pressed:#8F1E10;--on-accent:#FFFFFF;--secondary:#165B4E;--muted:#42584F;--line:#A9C6B9;--control-border:#46635A;--band:#172622;--mint-on-dark:#9CE8C8;--radius:14px;--font-heading:'IBM Plex Sans',system-ui,sans-serif;--font-body:'Public Sans',system-ui,sans-serif;color-scheme:light}html{background-color:var(--background);color:var(--text)}body{background-color:var(--background);color:var(--text);font-family:var(--font-body);line-height:1.62}h1,h2,h3,h4,.ss-heading{font-family:var(--font-heading);color:var(--text);font-weight:600;letter-spacing:-0.022em;text-wrap:balance}h1{letter-spacing:-0.03em}a{color:var(--secondary);text-decoration-thickness:2px;text-underline-offset:3px}a:hover{color:#0E443B}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--secondary);outline-offset:3px}.ss-header{background-color:var(--background);color:var(--text)}.ss-header .brand,.ss-header a{color:var(--text)}.ss-header a:hover{color:var(--secondary)}.ss-hero,.ss-hero-head{background-color:var(--background)}.ss-hero h1{font-weight:600}.ss-tool,.csg-workbench{background-color:var(--surface);color:var(--text);border:2px solid var(--secondary);border-radius:16px;box-shadow:none}.ss-tool-part,.csg-inspector{background-color:var(--surface);border-radius:10px}.csg-canvas-well,.ss-drop{background-color:var(--surface-alt);border:2px dashed var(--control-border);border-radius:12px;color:var(--text);transition:background-color 120ms ease,border-color 120ms ease}.ss-drop:hover,.ss-drop.is-dragover,.csg-dropzone:hover,.csg-dropzone.is-dragover{background-color:#DFF2E9;border-color:var(--accent);border-style:solid}.csg-artboard{background-color:#FFFDF6;border-radius:6px;color:var(--text)}.csg-slot{border-radius:8px}.csg-slot.is-selected{outline:3px solid var(--accent);outline-offset:-3px}.ss-primary,button.ss-primary{background-color:var(--accent);color:var(--on-accent);border:2px solid var(--accent);border-radius:10px;min-height:50px;font-family:var(--font-body);font-weight:600;box-shadow:none;transition:background-color 120ms ease,border-color 120ms ease}.ss-primary:hover,button.ss-primary:hover{background-color:var(--accent-hover);border-color:var(--accent-hover);color:var(--on-accent)}.ss-primary:active,button.ss-primary:active{background-color:var(--accent-pressed);border-color:var(--accent-pressed);color:var(--on-accent)}.ss-primary[aria-disabled='true'],.ss-primary:disabled,button.ss-primary[aria-disabled='true']{background-color:#F7DDD8;border-color:var(--accent);color:var(--accent-pressed);cursor:not-allowed}.ss-primary[aria-disabled='true']:hover,.ss-primary:disabled:hover,button.ss-primary[aria-disabled='true']:hover{background-color:#F7DDD8;border-color:var(--accent-hover);color:var(--accent-pressed)}.ss-secondary,button.ss-secondary{background-color:var(--surface);color:var(--text);border:2px solid var(--secondary);border-radius:10px;min-height:46px;font-weight:600;box-shadow:none;transition:background-color 120ms ease,border-color 120ms ease}.ss-secondary:hover,button.ss-secondary:hover{background-color:#DFF2E9;border-color:#0E443B;color:var(--text)}.ss-secondary:active,button.ss-secondary:active{background-color:#CBE7DA;color:var(--text)}.ss-secondary:disabled,button.ss-secondary:disabled{background-color:#EDF5F0;border-color:#7FA394;color:#4B635A;cursor:not-allowed}button.quiet-action,.quiet-action{background:transparent;color:var(--secondary);text-decoration:underline;text-underline-offset:4px;border-radius:6px;min-height:44px}input[type='text'],input[type='email'],input[type='number'],input[type='search'],select,textarea{background-color:#FFFFFF;color:var(--text);border:2px solid var(--control-border);border-radius:10px;min-height:48px;transition:border-color 120ms ease,background-color 120ms ease}input:hover,select:hover,textarea:hover{border-color:#243F37}input:focus,select:focus,textarea:focus{border-color:var(--secondary);background-color:#FFFFFF;outline:3px solid var(--secondary);outline-offset:2px}input[aria-invalid='true']{border-color:var(--accent);background-color:#FFF5F3}input:disabled,select:disabled,textarea:disabled{background-color:#EDF5F0;border-color:#8DAFA2;color:#4B635A}select{appearance:none}input[type='checkbox'],input[type='radio']{accent-color:var(--secondary)}input[type='range']{appearance:none;accent-color:var(--secondary);height:6px;background-color:#CFE7DC;border:1px solid var(--control-border);border-radius:6px;cursor:pointer}input[type='range']::-webkit-slider-thumb{appearance:none;width:22px;height:22px;border-radius:50%;background-color:var(--surface);border:3px solid var(--secondary)}input[type='range']:hover::-webkit-slider-thumb{border-color:var(--accent)}input[type='range']:active::-webkit-slider-thumb{border-color:var(--accent-pressed)}input[type='range']:disabled{background-color:#EDF5F0;border-color:#A9C6B9;cursor:not-allowed}input[type='range']:disabled::-webkit-slider-thumb{border-color:#8DAFA9;cursor:not-allowed}.csg-swatch{border-radius:6px;border:2px solid rgba(23,38,34,0.28)}.csg-hex{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;text-transform:uppercase}.csg-status,status-strip,[role='status']{color:var(--muted)}.csg-status[data-tone='success']{color:var(--secondary);font-weight:600}.csg-status[data-tone='error']{color:var(--accent);font-weight:600}details.ss-tool-more>summary{color:var(--secondary);font-weight:600;border-radius:8px;min-height:44px}details.ss-tool-more>summary:hover{background-color:var(--surface-alt)}.csg-privacy-band{background-color:#CFE7DC;border-radius:16px}.csg-closing,.ss-closing{background-color:var(--band);color:#FFFDF6;border-radius:16px}.csg-closing a,.ss-closing a{color:#FFFFFF;text-decoration-color:var(--mint-on-dark)}.csg-closing a:hover,.ss-closing a:hover{color:var(--mint-on-dark)}.csg-fade-in{animation:csgSettle 180ms ease-out both}@keyframes csgSettle{from{opacity:0;transform:scale(0.985)}to{opacity:1;transform:scale(1)}}@media (prefers-reduced-motion:reduce){.csg-fade-in{animation:none}.ss-primary,.ss-secondary,.ss-drop,a{transition:none}}",
-  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "character-sheet-editor"
+    "executableCapabilityIds": [
+      "character-sheet-editor"
+    ],
+    "authE2E": true,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap"
   ],
-  "authE2E": true,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Editor",
-    "links": [
-      {
-        "label": "Character Sheet Generator",
-        "href": "/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "Policies",
-    "links": [
-      {
-        "label": "Privacy Policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of Use",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie Policy",
-        "href": "/cookies/"
-      }
-    ]
+    {
+      "title": "Editor",
+      "links": [
+        {
+          "label": "Character Sheet Generator",
+          "href": "/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Use",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "An independent, free browser tool run by one person. Your art, notes and palette stay on your device; only a message you choose to send through the contact form is sent to us.",
+  "analyticsTags": {
+    "ga4": "G-4R5J155TSV",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "charactersheetgenerator.com"
+    }
   }
-],
-  "footerNote": "An independent, free browser tool run by one person. Your art, notes and palette stay on your device; only a message you choose to send through the contact form is sent to us."
 }

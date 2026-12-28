@@ -506,11 +506,11 @@ export default function CharacterSheetTool({ t }: { t: UiStrings }) {
               </div>
               <div className="ss-field">
                 <label htmlFor="traits">{t.traitsLabel}</label>
-                <input id="traits" type="text" value={traits} placeholder={t.traitsPlaceholder} onChange={(e) => setTraits(e.target.value)} />
+                <input id="traits" data-tool-input="traits" type="text" value={traits} placeholder={t.traitsPlaceholder} onChange={(e) => setTraits(e.target.value)} />
               </div>
               <div className="ss-field">
                 <label htmlFor="notes">{t.notesLabel}</label>
-                <textarea id="notes" rows={2} value={notes} placeholder={t.notesPlaceholder} onChange={(e) => setNotes(e.target.value)} />
+                <textarea id="notes" data-tool-input="notes" rows={2} value={notes} placeholder={t.notesPlaceholder} onChange={(e) => setNotes(e.target.value)} />
               </div>
               <div className="ss-field">
                 <label htmlFor="swatches">{t.paletteLabel}</label>

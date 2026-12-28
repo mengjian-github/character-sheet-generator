@@ -233,6 +233,13 @@ li { margin-bottom: 0.35em; }
   background: var(--surface-alt); border: 1.5px solid var(--line); font-size: 0.875rem;
 }
 .csh-chip[data-filled="true"] { border-color: var(--secondary); background: #E4F2EB; }
+.csh-chip-select {
+  display: flex; align-items: center; gap: 0.4rem; min-width: 0; flex: 1;
+  background: none; border: none; padding: 0; font: inherit; color: inherit; text-align: left; cursor: pointer;
+}
+.csh-chip.is-selected { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+.csh-chip-select[aria-pressed="true"] { color: var(--accent); font-weight: 700; }
+.csh-chip-select[aria-pressed="true"] .csh-chip-name::before { content: "● "; }
 .csh-chip-name { font-weight: 600; white-space: nowrap; }
 .csh-chip-file { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; min-width: 0; }
 .csh-chip-clear {
