@@ -78,7 +78,7 @@ export function SiteHeader({
         rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;600&family=Public+Sans:wght@400;500;600&display=swap"
       />
-      <Header brand={<Brand config={config} />} links={linkGroup} menuLabel={t.menuLabel} className="csg-header" />
+      <Header brand={<Brand config={config} />} links={links} menuLabel={t.menuLabel} className="csg-header" />
     </Fragment>
   );
 }
