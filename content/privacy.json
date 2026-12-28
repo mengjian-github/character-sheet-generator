@@ -12,6 +12,11 @@
   ],
   "sections": [
     {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    },
+    {
       "id": "local-tool-data",
       "title": "What stays on your device",
       "body": "Every image you drop into a slot is read by your own browser, and exported PNG or project JSON files save straight to your device. Nothing on the artboard travels to us.",
