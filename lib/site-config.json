@@ -73,6 +73,34 @@
       "lastModified": "2026-12-28"
     },
     {
+      "path": "/guide/",
+      "contentKey": "guide",
+      "title": "Character Sheet Guide — Turnarounds, Expressions and Export Checks",
+      "description": "A step-by-step guide to Character Sheet Generator: building a clean three-view turnaround, writing traits and palette notes artists can use, and checking your PNG before you share it.",
+      "index": true,
+      "canonical": "/guide/",
+      "navLabel": "Guide",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/guide/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": null,
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
       "path": "/privacy/",
       "contentKey": "privacy",
       "title": "Privacy Policy — Character Sheet Generator",
@@ -160,6 +188,10 @@
     {
       "label": "Home",
       "href": "/"
+    },
+    {
+      "label": "Guide",
+      "href": "/guide/"
     }
   ],
   "navGroups": [],

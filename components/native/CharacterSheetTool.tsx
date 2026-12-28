@@ -460,10 +460,6 @@ export default function CharacterSheetTool({ t }: { t: UiStrings }) {
           <div className="csh-topbar-actions">
             <button type="button" className="ss-secondary" onClick={trySample}>{t.trySample}</button>
             <button type="button" className="ss-secondary" onClick={startBlank}>{t.startBlank}</button>
-            <button type="button" className="ss-secondary csh-project-btn" onClick={saveProject}>{t.saveProject}</button>
-            <button type="button" className="ss-secondary csh-project-btn" onClick={() => openInputRef.current?.click()}>Open project</button>
-            <input ref={openInputRef} id="project-file" className="csh-visually-file" type="file" accept="application/json,.json" aria-label="Open project JSON" onClick={(e) => { e.currentTarget.value = ""; }}
-                onChange={(e) => { const f = e.target.files?.[0]; if (f) void openProject(f); }} />
           </div>
         </div>
 
@@ -536,9 +532,15 @@ export default function CharacterSheetTool({ t }: { t: UiStrings }) {
               })}
             </div>
 
-            <details className="csh-more">
+                        <details className="csh-more">
               <summary>More options</summary>
               <div className="csh-more-body">
+                <div className="csh-project-row">
+                  <button type="button" className="ss-secondary" onClick={saveProject}>{t.saveProject}</button>
+                  <button type="button" className="ss-secondary" onClick={() => openInputRef.current?.click()}>Open project</button>
+                  <input ref={openInputRef} id="project-file" className="csh-visually-file" type="file" accept="application/json,.json" aria-label="Open project JSON" onClick={(e) => { e.currentTarget.value = ""; }}
+                    onChange={(e) => { const f = e.target.files?.[0]; if (f) void openProject(f); }} />
+                </div>
                 <div className="ss-field">
                   <label htmlFor="export-scale">Export scale</label>
                   <select id="export-scale" value={exportScale} onChange={(e) => setExportScale(Number(e.target.value))}>

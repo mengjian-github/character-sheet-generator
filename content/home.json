@@ -24,7 +24,7 @@
     {
       "id": "tool",
       "title": "The editor, ready to use",
-      "body": "The editor opens on a cream artboard with ink labels, subtle guides and coral actions. Choose an OC profile, a three-view turnaround or an expression sheet, then shape the layout around art you already own.",
+      "body": "The editor opens on a cream artboard with ink labels, subtle guides and coral actions. Choose an OC profile, a three-view turnaround or an expression sheet, then shape the layout around art you already own. The [step-by-step walkthrough](/guide/) covers the sample, the slots, the labels and the export in detail.",
       "steps": [
         {
           "title": "Study a real illustrated sample",
@@ -51,7 +51,7 @@
     {
       "id": "how-it-works",
       "title": "Build a clearer turnaround",
-      "body": "A strong reference board depends on choices made before layout. Consistent proportions, distinct expressions and disciplined color notes do more for another artist than a crowded page of unlabelled sketches.",
+      "body": "A strong reference board depends on choices made before layout. Consistent proportions, distinct expressions and disciplined color notes do more for another artist than a crowded page of unlabelled sketches. The [turnaround guide](/guide/) walks through head heights, template choice, expressions, traits and palette notes.",
       "steps": [
         {
           "title": "Match head height and eye lines",
@@ -93,6 +93,11 @@
           "body": "Because there is no cloud project library behind the board, closing or reloading the page is not the way to archive a design you want to keep. Export the finished PNG and store that file somewhere you control before clearing the tab. The page uses only storage behavior needed for the tool to function and sets no advertising or tracking cookies. If you are working on a shared computer, finishing your export and closing the browser tab also removes the working session from view for the next person who sits down."
         }
       ]
+    },
+    {
+      "id": "guide",
+      "title": "The full guide",
+      "body": "Want the detail behind these steps? The [character sheet guide](/guide/) carries the editor walkthrough, the turnaround method and the export checks in full, so the home page stays short and the work stays documented."
     },
     {
       "id": "export-checks",
