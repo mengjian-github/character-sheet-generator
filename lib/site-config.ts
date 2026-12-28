@@ -168,6 +168,14 @@ export type SiteConfig = {
   visual: VisualSystem;
   composition?: CompositionTree;
   routeCompositions?: Record<string, CompositionTree>;
+  /** The owner's measurement tags. Loaded only on a production build. */
+  analyticsTags?: {
+    ga4?: string;
+    gtm?: string;
+    clarity?: string;
+    cloudflare?: string;
+    plausible?: { src?: string; domain?: string };
+  };
   qualityContractVersion?: "site-factory-v2.1@2.1.0" | null;
   qualityData?: {
     cloudUploads: boolean;
