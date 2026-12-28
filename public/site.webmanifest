@@ -1,0 +1,16 @@
+{
+  "name": "Character Sheet Generator",
+  "short_name": "Character Sheet Generato",
+  "description": "Lay out your own art as a 3000×2000 character reference sheet with front, side and back views, expressions, palette and notes. Runs in your browser; nothing uploads.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#dff0e8",
+  "theme_color": "#dff0e8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Privacy Policy — Character Sheet Generator",
+  "description": "How Character Sheet Generator keeps your art, notes, and palette local in your browser, and what personal data a contact form message sends.",
+  "h1": "Privacy Policy",
+  "heroText": "Character Sheet Generator runs its editor locally in your browser. Your artwork, labels, notes, and color palette swatches are never uploaded to our servers, placed in page URLs, or written to analytics logs.",
+  "ctas": [
+    {
+      "label": "Send a privacy request",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "local-tool-data",
+      "title": "What stays on your device",
+      "body": "Every image you drop into a slot is read by your own browser, and exported PNG or project JSON files save straight to your device. Nothing on the artboard travels to us.",
+      "items": [
+        {
+          "title": "Images and layout",
+          "body": "PNG, JPEG, and WebP files, their positions and scale, and your view labels stay in browser memory while you edit. Closing or resetting the tab clears unsaved work."
+        },
+        {
+          "title": "Text and swatches",
+          "body": "Names, traits, notes, and HEX color values you type into the editor are rendered locally and never sent to us in a network request."
+        },
+        {
+          "title": "Exports and projects",
+          "body": "A finished PNG and a saved project JSON are written to your downloads folder or chosen location. Keeping those files backed up is your responsibility."
+        }
+      ]
+    },
+    {
+      "id": "browser-storage-and-tracking",
+      "title": "Browser storage and tracking",
+      "body": "The editor does not rely on advertising cookies or analytics scripts to function. Details of browser storage are listed in our [cookie policy](/cookies/).",
+      "items": [
+        {
+          "title": "No cross-site profiling",
+          "body": "We do not use advertising pixels, session-replay scripts, or third-party analytics to follow you across websites or build a profile of your interests."
+        },
+        {
+          "title": "Safe project reopening",
+          "body": "Reopening a project JSON reads that file on your device. Imported project data is checked by strict validation and is never executed as code or markup."
+        }
+      ]
+    },
+    {
+      "id": "contact-messages",
+      "title": "When you contact us",
+      "body": "Using the form on our [contact page](/contact/) sends your name, email address, and message to our backend so the owner can read and reply. This is the one feature that transmits text you type to us.",
+      "items": [
+        {
+          "title": "What we keep",
+          "body": "We keep the message contents, your reply address, and the basic delivery details needed to answer you and to prevent spam or abuse."
+        },
+        {
+          "title": "How long we keep it",
+          "body": "We use contact details only to respond, investigate issues you report, or handle privacy requests, and keep them only as long as that purpose requires."
+        },
+        {
+          "title": "Your choices and rights",
+          "body": "You can ask to see, correct, or delete a message you sent by writing through the contact form. Visiting the [sheet maker](/) never requires sending personal data."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy — Character Sheet Generator",
+    "author": {
+      "@type": "Organization",
+      "name": "Character Sheet Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Character Sheet Generator"
+    },
+    "mainEntityOfPage": "https://charactersheetgenerator.com/privacy/"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Terms of Use — Character Sheet Generator",
+  "description": "The terms for using Character Sheet Generator: your rights to your art, local file responsibility, acceptable use, and the limits of a free browser tool.",
+  "h1": "Terms of Use",
+  "heroText": "These terms govern your use of Character Sheet Generator, a free browser-based reference board tool run by an independent owner. By using the editor or saving its files, you agree to these terms.",
+  "ctas": [
+    {
+      "label": "Return to the editor",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "your-content-and-exports",
+      "title": "Your art and your exports",
+      "body": "You keep every right you already hold in the images, labels, and notes you place on the artboard. Nothing you make with the editor is claimed by us.",
+      "items": [
+        {
+          "title": "Permission to place images",
+          "body": "Only place images you own, have licensed, or have permission to use. Because files stay local, you are responsible for ensuring your character design reference material is lawful to copy and publish."
+        },
+        {
+          "title": "Personal and commercial use",
+          "body": "You may use your exported sheets for personal portfolios, client work, or commissions without paying us a fee or adding attribution to the image."
+        },
+        {
+          "title": "Built-in sample artwork",
+          "body": "The illustrated courier sample is provided so you can test layout, labels, and export before adding your own drawings. You may use it freely for testing and practice."
+        }
+      ]
+    },
+    {
+      "id": "acceptable-use-and-availability",
+      "title": "Acceptable use and availability",
+      "body": "Use the site lawfully and do not try to disrupt its hosting or abuse the message form. We may block automated traffic that threatens the service.",
+      "items": [
+        {
+          "title": "Your own backups",
+          "body": "The tool runs locally and keeps no cloud backup of your work. Save the editable project JSON and exported PNGs often, especially before clearing browser data."
+        },
+        {
+          "title": "Service updates",
+          "body": "We may update or change features over time. PNG and project files already saved on your device remain yours to keep and open."
+        },
+        {
+          "title": "No scraping for resale",
+          "body": "Do not scrape the site or repackage its code and built-in sample artwork as a competing product without permission."
+        }
+      ]
+    },
+    {
+      "id": "disclaimers-and-liability",
+      "title": "No warranty and limited liability",
+      "body": "The editor is provided as is, without warranties of uninterrupted availability or error-free image decoding. Always check a proof before ordering printed copies of a three-view turnaround.",
+      "items": [
+        {
+          "title": "Liability limits",
+          "body": "To the extent the law allows, we are not liable for lost artwork, unsaved browser data, printing costs, or indirect damages arising from use of the tool."
+        },
+        {
+          "title": "Statutory rights",
+          "body": "Some places do not allow certain warranty or liability exclusions, so these limits apply only to the extent permitted where you live."
+        }
+      ]
+    },
+    {
+      "id": "changes-and-questions",
+      "title": "Changes and questions",
+      "body": "When these terms change, we update this page, and continued use after an update means the revised terms apply to later visits. Send questions through our [contact form](/contact/), and read our [privacy policy](/privacy/) for data handling.",
+      "items": [
+        {
+          "title": "Severability",
+          "body": "If one clause here is found unenforceable where you live, the remaining clauses continue to apply between you and the site."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Use — Character Sheet Generator",
+    "author": {
+      "@type": "Organization",
+      "name": "Character Sheet Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Character Sheet Generator"
+    },
+    "mainEntityOfPage": "https://charactersheetgenerator.com/terms/"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Cookie Policy — Character Sheet Generator",
+  "description": "How Character Sheet Generator uses (and avoids) cookies, why your artboard projects live in local files instead, and how to clear browser data.",
+  "h1": "Cookie Policy",
+  "heroText": "Character Sheet Generator does not use advertising or analytics cookies to track your drawing or writing. The reference board works in your browser without setting tracking cookies on your device.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies-and-local-storage",
+      "title": "Cookies and local storage",
+      "body": "The editor saves your work as downloadable PNG and project JSON files on your own device rather than storing artboards in cookies. Essential security cookies set by our hosting network, if any, exist only to block abuse and keep pages reachable.",
+      "items": [
+        {
+          "title": "No ad or analytics cookies",
+          "body": "We do not set cookies that profile your visits, measure ad conversions, or share your browsing behavior with third parties."
+        },
+        {
+          "title": "Projects live outside cookies",
+          "body": "Clearing cookies will not delete project JSON or PNG files you already saved to your downloads folder, because those live outside your browser's cookie storage."
+        }
+      ]
+    },
+    {
+      "id": "managing-cookies",
+      "title": "Managing cookies in your browser",
+      "body": "You can block or delete cookies in your browser settings at any time. Blocking cookies does not stop you from placing local images on the artboard or exporting a PNG.",
+      "items": [
+        {
+          "title": "Before you clear site data",
+          "body": "Clearing site data or cache removes temporary browser state on your device, so export a project JSON first for any work you want to reopen."
+        },
+        {
+          "title": "Report a cookie you spot",
+          "body": "Write to us through the [contact page](/contact/) with your browser name and the cookie's exact name if you notice one you do not recognize. You can also return to the [home page](/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookie Policy — Character Sheet Generator",
+    "author": {
+      "@type": "Organization",
+      "name": "Character Sheet Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Character Sheet Generator"
+    },
+    "mainEntityOfPage": "https://charactersheetgenerator.com/cookies/"
+  }
+}

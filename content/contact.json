@@ -1,0 +1,86 @@
+{
+  "title": "Contact Character Sheet Generator",
+  "description": "Send a message to Character Sheet Generator about a local export problem, a sheet layout issue, privacy, or an idea for the tool.",
+  "h1": "Contact Character Sheet Generator",
+  "heroText": "Write to the owner of Character Sheet Generator through the form on this page. Messages go to the site's own backend so we can read them and reply to the email address you give.",
+  "ctas": [
+    {
+      "label": "Open the sheet maker",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "A short note with a concrete example is easier to act on than a general bug report. Pick the kind of message that fits and include the details listed under it.",
+      "items": [
+        {
+          "title": "Export or layout trouble",
+          "body": "Tell us your browser and its version, the image formats you placed (PNG, JPEG, or WebP), and what you expected from the watermark free export versus what you got."
+        },
+        {
+          "title": "Slots, labels, or palette",
+          "body": "Name the template (an oc reference sheet, three-view turnaround, or expression sheet), the label lengths you used, and which slot did not behave as expected."
+        },
+        {
+          "title": "Privacy, terms, or cookies",
+          "body": "For a deletion request or a policy question, give the email address you used on an earlier message and the date you sent it so we can find the thread."
+        },
+        {
+          "title": "Feature ideas",
+          "body": "Suggest one practical improvement for a character design reference board and explain the task it would make easier. We read every suggestion but cannot promise a build date."
+        }
+      ]
+    },
+    {
+      "id": "how-replies-work",
+      "title": "What to expect next",
+      "body": "One person runs this site and answers messages by email as time allows, so a tricky export question can take several days. Read the [privacy policy](/privacy/) for how messages are stored, or check the [terms of use](/terms/) for legal questions.",
+      "items": [
+        {
+          "title": "Keep private details out",
+          "body": "Do not paste passwords, payment details, or private links into your message. Describing the file format and slot layout is usually enough to diagnose a problem."
+        },
+        {
+          "title": "When to follow up",
+          "body": "If you have not heard back after one week, send a single short follow-up with your original subject line rather than opening several new threads."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What we cannot help with",
+      "body": "Because your artwork never reaches our server, some problems have to be solved on your own device. These are the limits of what we can do for you.",
+      "items": [
+        {
+          "title": "Recovering lost local work",
+          "body": "We cannot restore an unsaved canvas or a session cleared by your browser. Check your downloads folder for a saved project JSON or an exported PNG."
+        },
+        {
+          "title": "Drawing, licensing, or commissions",
+          "body": "We do not redraw your art, settle ownership disputes over a character design, or give legal advice. For copyright questions, consult a qualified professional."
+        },
+        {
+          "title": "Refunds or account billing",
+          "body": "The tool is free and has no accounts, subscriptions, or paid tiers, so there are no charges or cancellations for us to process."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Character Sheet Generator",
+    "author": {
+      "@type": "Organization",
+      "name": "Character Sheet Generator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Character Sheet Generator"
+    },
+    "mainEntityOfPage": "https://charactersheetgenerator.com/contact/"
+  }
+}
