@@ -483,12 +483,6 @@ export default function CharacterSheetTool({ t }: { t: UiStrings }) {
                       <span className="csh-chip-name">{labels[slot]}</span>
                       <span className="csh-chip-file">{p ? p.file : t.slotEmpty}</span>
                     </button>
-                    <label className="csh-chip-replace" onClick={(e) => e.stopPropagation()}>
-                      <span>{p ? t.swapSlot : t.slotAddLabel}</span>
-                      <input type="file" className="csh-visually-file" accept="image/png,image/jpeg,image/webp" aria-label={`${t.swapSlot} ${labels[slot]}`}
-                        onClick={(e) => { e.currentTarget.value = ""; }}
-                        onChange={(e) => { if (e.target.files?.length) void ingestFiles(e.target.files, slot); }} />
-                    </label>
                     {p ? <button type="button" className="csh-chip-clear" aria-label={`${t.clearSlot} ${labels[slot]}`} onClick={(e) => { e.stopPropagation(); removeSlot(slot); }}>×</button> : null}
                   </div>
                 );
@@ -514,27 +508,26 @@ export default function CharacterSheetTool({ t }: { t: UiStrings }) {
               </div>
             </div>
 
-            <div className="csh-swatches" role="group" aria-label={t.paletteLabel}>
-              {chipList.map((hex, i) => {
-                const invalid = chipHexError(hex);
-                return (
-                  <div key={i} className={`csh-swatch${invalid ? " is-invalid" : ""}`}>
-                    <input type="color" value={HEX_RE.test(hex) ? hex : "#cccccc"} aria-label={`${t.swatchAria} ${i + 1}`} onChange={(e) => {
-                      const v = e.target.value.toUpperCase();
-                      const next = [...chipList]; next[i] = v; setPaletteText(next.join(", "));
-                    }} />
-                    <input type="text" value={hex} aria-label={`${t.swatchAria} ${i + 1} hex`} onChange={(e) => {
-                      const next = [...chipList]; next[i] = e.target.value.trim(); setPaletteText(next.join(", "));
-                    }} />
-                    {invalid ? <small className="csh-hex-err">{invalid}</small> : null}
-                  </div>
-                );
-              })}
-            </div>
-
-                        <details className="csh-more">
+            <details className="csh-more">
               <summary>More options</summary>
               <div className="csh-more-body">
+                <div className="csh-swatches" role="group" aria-label={t.paletteLabel}>
+                  {chipList.map((hex, i) => {
+                    const invalid = chipHexError(hex);
+                    return (
+                      <div key={i} className={`csh-swatch${invalid ? " is-invalid" : ""}`}>
+                        <input type="color" value={HEX_RE.test(hex) ? hex : "#cccccc"} aria-label={`${t.swatchAria} ${i + 1}`} onChange={(e) => {
+                          const v = e.target.value.toUpperCase();
+                          const next = [...chipList]; next[i] = v; setPaletteText(next.join(", "));
+                        }} />
+                        <input type="text" value={hex} aria-label={`${t.swatchAria} ${i + 1} hex`} onChange={(e) => {
+                          const next = [...chipList]; next[i] = e.target.value.trim(); setPaletteText(next.join(", "));
+                        }} />
+                        {invalid ? <small className="csh-hex-err">{invalid}</small> : null}
+                      </div>
+                    );
+                  })}
+                </div>
                 <div className="csh-project-row">
                   <button type="button" className="ss-secondary" onClick={saveProject}>{t.saveProject}</button>
                   <button type="button" className="ss-secondary" onClick={() => openInputRef.current?.click()}>Open project</button>
