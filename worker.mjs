@@ -1,4 +1,8 @@
 import { handleApiRoute } from "./backend/api.mjs";
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+import { fulfillStripeEvent, handlePayRoutes } from "./backend/pay.mjs";
+import { handleAuthRoutes } from "./backend/auth.mjs";
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
 //                            enforced header still carries base-uri,
@@ -199,8 +203,22 @@ async function retainedStyle(request, response, env, ctx) {
 
 export default {
   async fetch(request, env, ctx) {
+    // Platform auth + payment relay: mounted first, before the site's own API
+    // and any static fallback, so the bridge owns /api/auth/* and /api/pay/relay
+    // when the broker pair is bound. Both return null when unbound, and the
+    // site's own fallback handlers in backend/auth.mjs and backend/pay.mjs
+    // then serve the same routes.
+    const authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
+    if (authResponse) return authResponse;
+    const relayResponse = await handleShipsiteRelay(request, env, { projectId: env.SHIPSITE_PROJECT_ID, fulfill: (event, e) => fulfillStripeEvent(event, e) });
+    if (relayResponse) return relayResponse;
     const apiResponse = await handleApiRoute(request, env);
     if (apiResponse) return apiResponse;
+    // Site fallbacks for when the platform auth/relay modules are unbound.
+    const authFallback = await handleAuthRoutes(request, env);
+    if (authFallback) return authFallback;
+    const payFallback = await handlePayRoutes(request, env);
+    if (payFallback) return payFallback;
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
