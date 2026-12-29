@@ -129,6 +129,11 @@ export function CopySections({
                   <InlineText text={section.body} />
                 </p>
               ) : null}
+              {section.body2 ? (
+                <p className="csg-lede">
+                  <InlineText text={section.body2} />
+                </p>
+              ) : null}
             </header>
             <SectionBody section={section} />
           </div>
