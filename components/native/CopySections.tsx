@@ -11,17 +11,22 @@ export type { PageTable as CopyTableData } from "@/lib/content";
 /** Render "[label](/href)" links inside approved copy as real anchors. */
 export function InlineText({ text }: { text: string }): ReactNode {
   const parts: ReactNode[] = [];
-  const pattern = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+  // Links "[label](href)" and emphasis "**phrase**" from approved copy.
+  const pattern = /\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*/g;
   let last = 0;
   let match: RegExpExecArray | null;
   let key = 0;
   while ((match = pattern.exec(text)) !== null) {
     if (match.index > last) parts.push(text.slice(last, match.index));
-    parts.push(
-      <a key={`l${key++}`} href={match[2]}>
-        {match[1]}
-      </a>,
-    );
+    if (match[2] !== undefined) {
+      parts.push(
+        <a key={`l${key++}`} href={match[2]}>
+          {match[1]}
+        </a>,
+      );
+    } else {
+      parts.push(<strong key={`s${key++}`}>{match[3]}</strong>);
+    }
     last = match.index + match[0].length;
   }
   if (last < text.length) parts.push(text.slice(last));
