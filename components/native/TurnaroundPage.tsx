@@ -60,7 +60,8 @@ export default function TurnaroundPage({ content, config }: PageProps) {
             </a>
             <p className="csg-related">
               New to turnarounds? Read the{" "}
-              <a href="/guide/">full character sheet guide</a> for the whole reference-sheet workflow.
+              <a href="/guide/">full character sheet guide</a> for the whole reference-sheet workflow. For a handoff page with expressions and palette, the{" "}
+              <a href="/oc-sheet-maker/">OC sheet maker</a> uses the same editor on its OC profile preset.
             </p>
           </div>
         </section>

@@ -193,6 +193,17 @@
       "navLabel": "Turnaround",
       "lastModified": "2026-12-29",
       "canonical": "/character-turnaround-generator/"
+    },
+    {
+      "path": "/oc-sheet-maker/",
+      "contentKey": "oc-sheet-maker",
+      "role": "tool_variant",
+      "title": "OC Sheet Maker — Views, Expressions & Color Palette",
+      "description": "Build an OC reference sheet locally with an OC profile preset, six image slots, color swatches and notes. Edit a real sample and export a 3000×2000 PNG.",
+      "index": true,
+      "navLabel": "OC Sheet Maker",
+      "lastModified": "2026-12-29",
+      "canonical": "/oc-sheet-maker/"
     }
   ],
   "nav": [
@@ -202,13 +213,17 @@
     },
     {
       "label": "Guide",
-    "href": "/guide/"
-  },
-  {
-    "label": "Turnaround",
-    "href": "/character-turnaround-generator/"
-  }
-],
+      "href": "/guide/"
+    },
+    {
+      "label": "Turnaround",
+      "href": "/character-turnaround-generator/"
+    },
+    {
+      "label": "OC Sheet Maker",
+      "href": "/oc-sheet-maker/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
