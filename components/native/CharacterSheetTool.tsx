@@ -286,17 +286,38 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
     drawBoard(ctx, { preset, placements, name, traits, notes, palette: validPalette, labels, fallbackName: t.nameLabel, notesTitle: t.notesLabel });
   }, [preset, placements, name, traits, notes, validPalette, labels, t.nameLabel, t.notesLabel]);
   useEffect(() => { draw(); }, [draw]);
-  useEffect(() => () => { if (exportUrlRef.current) URL.revokeObjectURL(exportUrlRef.current); }, []);
+  // Only the operation for the current sheet may publish an image, download or status.
+  const revision = useRef(0);
+  const readingFiles = useRef(false);
+  const invalidate = useCallback((keepFiles = false) => {
+    if (exportUrlRef.current) {
+      URL.revokeObjectURL(exportUrlRef.current);
+      exportUrlRef.current = null;
+    }
+    setExportBlob(null);
+    setStatusOverride(null);
+    setError(null);
+    // Editing text while an upload decodes should keep the incoming pictures.
+    if (keepFiles && readingFiles.current) return revision.current;
+    readingFiles.current = false;
+    setBusy(false);
+    return ++revision.current;
+  }, []);
+  useEffect(() => () => {
+    revision.current++;
+    if (exportUrlRef.current) URL.revokeObjectURL(exportUrlRef.current);
+  }, []);
 
   const ingestFiles = useCallback(async (files: FileList | File[], onlySlot?: SlotId) => {
     const list = Array.from(files);
     if (!list.length) return;
-    setStatusOverride(null);
+    const id = invalidate();
     const badType = list.find((f) => !/^image\/(png|jpeg|webp)$/.test(f.type));
     if (badType) {
       const msg = `${badType.name}: Use a PNG, JPEG or WebP image file.`;
       setError(msg); setStatusOverride(msg); return;
     }
+    readingFiles.current = true;
     setBusy(true);
     try {
       const loaded: { file: File; img: HTMLImageElement }[] = [];
@@ -304,6 +325,7 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
         const url = URL.createObjectURL(file);
         try { loaded.push({ file, img: await loadImage(url) }); }
         finally { URL.revokeObjectURL(url); }
+        if (id !== revision.current) return;
       }
       setPlacements((cur) => {
         const next = { ...cur };
@@ -325,49 +347,59 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
       setBlankTouched(false);
       setError(null);
     } catch {
+      if (id !== revision.current) return;
       const msg = `${list[0].name}: Use a PNG, JPEG or WebP image file.`;
       setError(msg); setStatusOverride(msg);
     } finally {
-      setBusy(false);
+      if (id === revision.current) { readingFiles.current = false; setBusy(false); }
     }
-  }, []);
+  }, [invalidate]);
 
-  const trySample = useCallback(() => {
-    setError(null); setStatusOverride(null);
-    const next: Partial<Record<SlotId, Placement>> = {};
-    for (const s of SLOT_ORDER) next[s] = { img: new Image(), file: `pip-${s}.png`, scale: 100, x: 0, y: 0 };
-    Promise.all(SLOT_ORDER.map((s) => loadImage(drawSampleView(600, 760, s)))).then((imgs) => {
-      SLOT_ORDER.forEach((s, i) => { next[s] = { img: imgs[i], file: `pip-${s}.png`, scale: 100, x: 0, y: 0 }; });
-      setPlacements({ ...next });
-      draw();
-    });
-    setPlacements({ ...next });
-    setName("Pip");
-    setTraits("Courier · 22 · quick on her feet");
-    setNotes("Waxed canvas raincoat. Green satchel on right hip. Freckles.");
-    setPaletteText("#F4A259, #79D8B2, #F2D0A4, #C9301C, #165B4E");
-    setSampleActive(true); setBlankTouched(false); setSelected("front");
-  }, []);
+  const trySample = useCallback(async () => {
+    const id = invalidate();
+    setBusy(true);
+    try {
+      const imgs = await Promise.all(SLOT_ORDER.map((s) => loadImage(drawSampleView(600, 760, s))));
+      if (id !== revision.current) return;
+      const next: Partial<Record<SlotId, Placement>> = {};
+      SLOT_ORDER.forEach((s, i) => { next[s] = { img: imgs[i], file: "pip-" + s + ".png", scale: 100, x: 0, y: 0 }; });
+      setPlacements(next);
+      setName("Pip");
+      setTraits("Courier · 22 · quick on her feet");
+      setNotes("Waxed canvas raincoat. Green satchel on right hip. Freckles.");
+      setPaletteText("#F4A259, #79D8B2, #F2D0A4, #C9301C, #165B4E");
+      setSampleActive(true); setBlankTouched(false); setSelected("front");
+    } catch {
+      if (id === revision.current) setError(t.errorRead);
+    } finally {
+      if (id === revision.current) setBusy(false);
+    }
+  }, [invalidate, t.errorRead]);
 
   const startBlank = useCallback(() => {
+    invalidate();
     setPlacements({}); setName(""); setTraits(""); setNotes("");
     setPaletteText(DEFAULT_PALETTE.join(", "));
     setSampleActive(false); setBlankTouched(true); setError(null); setStatusOverride(null);
     nameRef.current?.focus();
-  }, []);
+  }, [invalidate]);
 
   const removeSlot = useCallback((slot: SlotId) => {
+    invalidate();
     setSampleActive(false);
     setPlacements((cur) => { const next = { ...cur }; delete next[slot]; return next; });
-  }, []);
+  }, [invalidate]);
 
   const updateSlot = (patch: Partial<Placement>) => {
+    invalidate(true);
     setPlacements((cur) => cur[selected] ? { ...cur, [selected]: { ...cur[selected]!, ...patch } } : cur);
   };
 
   const exportPng = useCallback(async () => {
+    if (busy) return;
     if (!ready) { nameRef.current?.focus(); setStatusOverride(t.notReadyHint); return; }
-    setBusy(true); setError(null);
+    const id = invalidate();
+    setBusy(true);
     try {
       draw();
       const canvas = canvasRef.current!;
@@ -378,6 +410,7 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
         outCanvas.getContext("2d")!.drawImage(canvas, 0, 0, w, h);
       }
       const blob = await new Promise<Blob | null>((resolve) => outCanvas.toBlob(resolve, "image/png"));
+      if (id !== revision.current) return;
       if (!blob) throw new Error("encode");
       const slug = (name.trim() || "character").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "character";
       const fileName = `${slug}-ref-sheet.png`;
@@ -391,9 +424,10 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
       setStatusOverride(`Exported ${fileName} — ${w}×${h} PNG (3000×2000 artboard)`);
       setBlankTouched(true);
     } catch {
+      if (id !== revision.current) return;
       const msg = t.errorRead; setError(msg); setStatusOverride(msg);
-    } finally { setBusy(false); }
-  }, [ready, draw, exportScale, name, t]);
+    } finally { if (id === revision.current) setBusy(false); }
+  }, [busy, ready, draw, exportScale, name, t, invalidate]);
 
   const saveProject = useCallback(() => {
     try {
@@ -413,8 +447,11 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
   }, [preset, name, traits, notes, paletteText, placements]);
 
   const openProject = useCallback(async (file: File) => {
+    const id = invalidate();
+    setBusy(true);
     try {
       const raw = JSON.parse(await file.text()) as Record<string, unknown>;
+      if (id !== revision.current) return;
       if (!raw || typeof raw !== "object" || raw.version !== 1 || !PRESETS.includes(raw.preset as PresetId)) throw new Error("shape");
       if (typeof raw.name !== "string" || typeof raw.traits !== "string" || typeof raw.notes !== "string" || typeof raw.paletteText !== "string") throw new Error("fields");
       if (!raw.slots || typeof raw.slots !== "object") throw new Error("slots");
@@ -425,6 +462,7 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
         if (!entry) continue;
         if (typeof entry !== "object" || typeof entry.dataUrl !== "string" || !/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(entry.dataUrl)) throw new Error("img");
         const img = await loadImage(entry.dataUrl);
+        if (id !== revision.current) return;
         next[s] = {
           img, file: String(entry.file || `${s}.png`).slice(0, 120),
           scale: Math.min(200, Math.max(50, Number(entry.scale) || 100)),
@@ -437,8 +475,12 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
       setPaletteText(raw.paletteText.slice(0, 200));
       setPlacements(next); setSampleActive(false); setBlankTouched(false);
       setError(null); setStatusOverride(null);
-    } catch { setError(OPEN_ERROR); setStatusOverride(OPEN_ERROR); }
-  }, []);
+    } catch {
+      if (id === revision.current) { setError(OPEN_ERROR); setStatusOverride(OPEN_ERROR); }
+    } finally {
+      if (id === revision.current) setBusy(false);
+    }
+  }, [invalidate]);
 
   const sel = placements[selected];
   const selLabel = labels[selected];
@@ -451,7 +493,7 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
         <div className="csh-topbar">
           <div className="csh-topbar-preset">
             <label htmlFor="preset">{t.presetLabel}</label>
-            <select id="preset" data-tool-input="preset" value={preset} onChange={(e) => setPreset(e.target.value as PresetId)}>
+            <select id="preset" data-tool-input="preset" value={preset} onChange={(e) => { invalidate(true); setPreset(e.target.value as PresetId); }}>
               <option value="oc-profile">{t.presetProfile}</option>
               <option value="turnaround">{t.presetTurnaround}</option>
               <option value="expression-sheet">{t.presetExpression}</option>
@@ -492,19 +534,19 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
             <div className="csh-fields">
               <div className="ss-field">
                 <label htmlFor="name">{t.nameLabel}</label>
-                <input id="name" data-tool-input="name" type="text" ref={nameRef} value={name} placeholder={t.namePlaceholder} onChange={(e) => { setName(e.target.value); setStatusOverride(null); }} />
+                <input id="name" data-tool-input="name" type="text" ref={nameRef} value={name} placeholder={t.namePlaceholder} onChange={(e) => { invalidate(true); setName(e.target.value); }} />
               </div>
               <div className="ss-field">
                 <label htmlFor="traits">{t.traitsLabel}</label>
-                <input id="traits" data-tool-input="traits" type="text" value={traits} placeholder={t.traitsPlaceholder} onChange={(e) => setTraits(e.target.value)} />
+                <input id="traits" data-tool-input="traits" type="text" value={traits} placeholder={t.traitsPlaceholder} onChange={(e) => { invalidate(true); setTraits(e.target.value); }} />
               </div>
               <div className="ss-field">
                 <label htmlFor="notes">{t.notesLabel}</label>
-                <textarea id="notes" data-tool-input="notes" rows={2} value={notes} placeholder={t.notesPlaceholder} onChange={(e) => setNotes(e.target.value)} />
+                <textarea id="notes" data-tool-input="notes" rows={2} value={notes} placeholder={t.notesPlaceholder} onChange={(e) => { invalidate(true); setNotes(e.target.value); }} />
               </div>
               <div className="ss-field">
                 <label htmlFor="swatches">{t.paletteLabel}</label>
-                <input id="swatches" data-tool-input="swatches" type="text" value={paletteText} aria-label={t.paletteAria} onChange={(e) => setPaletteText(e.target.value)} />
+                <input id="swatches" data-tool-input="swatches" type="text" value={paletteText} aria-label={t.paletteAria} onChange={(e) => { invalidate(true); setPaletteText(e.target.value); }} />
               </div>
             </div>
 
@@ -518,10 +560,10 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
                       <div key={i} className={`csh-swatch${invalid ? " is-invalid" : ""}`}>
                         <input type="color" value={HEX_RE.test(hex) ? hex : "#cccccc"} aria-label={`${t.swatchAria} ${i + 1}`} onChange={(e) => {
                           const v = e.target.value.toUpperCase();
-                          const next = [...chipList]; next[i] = v; setPaletteText(next.join(", "));
+                          invalidate(true); const next = [...chipList]; next[i] = v; setPaletteText(next.join(", "));
                         }} />
                         <input type="text" value={hex} aria-label={`${t.swatchAria} ${i + 1} hex`} onChange={(e) => {
-                          const next = [...chipList]; next[i] = e.target.value.trim(); setPaletteText(next.join(", "));
+                          invalidate(true); const next = [...chipList]; next[i] = e.target.value.trim(); setPaletteText(next.join(", "));
                         }} />
                         {invalid ? <small className="csh-hex-err">{invalid}</small> : null}
                       </div>
@@ -536,7 +578,7 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
                 </div>
                 <div className="ss-field">
                   <label htmlFor="export-scale">Export scale</label>
-                  <select id="export-scale" value={exportScale} onChange={(e) => setExportScale(Number(e.target.value))}>
+                  <select id="export-scale" value={exportScale} onChange={(e) => { invalidate(true); setExportScale(Number(e.target.value)); }}>
                     {[50, 75, 100, 150, 200].map((v) => <option key={v} value={v}>{v}%{v === 100 ? " (3000×2000)" : ""}</option>)}
                   </select>
                 </div>
@@ -565,7 +607,7 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
             </div>
 
             <div className="capability-actions csh-export-row">
-              <button type="button" className="ss-primary primary" aria-disabled={!ready} aria-busy={busy} onClick={() => void exportPng()}>{t.exportPng}</button>
+              <button type="button" className="ss-primary primary" aria-disabled={!ready || busy} aria-busy={busy} onClick={() => void exportPng()}>{t.exportPng}</button>
               {!ready ? <span className="csh-export-hint">{t.notReadyHint}</span> : null}
               {exportBlob ? (
                 <div className="csh-export-done">
