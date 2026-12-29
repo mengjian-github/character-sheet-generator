@@ -1026,8 +1026,12 @@
     }
   ],
   "footerNote": "An independent, free browser tool run by one person. Your art, notes and palette stay on your device; only a message you choose to send through the contact form is sent to us.",
+  "contactEmail": "hello@charactersheetgenerator.com",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-4R5J155TSV",
+    "clarity": "100eaxxch5z",
+    "gtm": "GTM-MJ768D9S",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "charactersheetgenerator.com"
