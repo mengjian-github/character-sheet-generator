@@ -248,8 +248,8 @@ function toDataUrl(img: HTMLImageElement): string {
 
 const OPEN_ERROR = "Project file could not be opened — choose a JSON project saved by this editor.";
 
-export default function CharacterSheetTool({ t }: { t: UiStrings }) {
-  const [preset, setPreset] = useState<PresetId>("oc-profile");
+export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: { t: UiStrings; initialPreset?: PresetId }) {
+  const [preset, setPreset] = useState<PresetId>(initialPreset);
   const [placements, setPlacements] = useState<Partial<Record<SlotId, Placement>>>({});
   const [name, setName] = useState("");
   const [traits, setTraits] = useState("");

@@ -1,0 +1,129 @@
+{
+  "title": "Character Turnaround Generator — Free Three-View Maker",
+  "description": "Build a free three-view character turnaround sheet (front, side, back) in your browser. Slots, view labels, swatches and notes — no uploads, no login.",
+  "h1": "Character turnaround generator",
+  "heroText": "The editor below is already set to a three-view turnaround board: Front, Side and Back slots, view labels, a character name, traits, notes and editable HEX swatches. Load your drawings, line them up, export a clean PNG — everything happens in your browser.",
+  "ctas": [
+    {
+      "label": "Read the turnaround guide",
+      "href": "/guide/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "editor",
+      "title": "The turnaround board, ready to edit",
+      "body": "This is the site's real editor, preset for turnarounds — not a screenshot or a mock-up. The board gives you three image slots labelled Front, Side and Back, each with its own editable view caption, plus fields for the character's name and traits, free-form notes, and swatches whose HEX codes you can change directly. Everything you place or type is handled on this page while you work: the editor runs entirely in your browser, so your drawings and text never leave your device, there is no account to create and nothing to upload. The privacy page explains how that local processing works in detail.",
+      "items": [
+        {
+          "title": "Worked example: take the courier apart",
+          "body": "Press Try sample and the board fills with an original three-view illustration of a mint-haired bicycle courier in an orange raincoat — front, side and back drawings at matched height, labeled swatches and short production notes. Use it as a live exercise, not just a picture: rename the Side caption to 'profile, walking' and watch the label update on the board instantly, the same way your own captions will. Edit one swatch's HEX to a deeper orange and the chip recolors in place, showing how a palette correction travels to the export. Read the notes and notice how each one points at something visible — a hood fold, a boot seam, which shoulder carries the bag strap. Then clear the sample and drop in your own three views; the identical controls now describe your character, and you already know how each control behaves."
+        },
+        {
+          "title": "Known limits",
+          "body": "The generator lays out art you already own; it does not draw new views for you, and nothing here sends a prompt to an AI model. Missing views stay visibly empty rather than being filled with placeholder graphics, so an unfinished board looks unfinished on purpose. If a source file is corrupt or cannot be decoded as a supported picture, that slot simply refuses it — re-export a fresh file from your art program and place it again."
+        }
+      ]
+    },
+    {
+      "id": "what-is",
+      "title": "What a character turnaround is for",
+      "body": "A character turnaround is a three-view turnaround: the same character drawn as front, side and back views at a consistent height, so any artist can reconstruct the design from any angle. The front side back views answer questions a single pose cannot — how a hood sits from behind, where a strap crosses the profile, what the silhouette reads like in motion. You need one whenever someone else will draw your character: commission handoffs, where the turnaround is the contract the finished art is checked against; outfit construction, where a costume maker needs every seam and closure visible from all sides; and animation or model-sheet work, where every frame must match a fixed design."
+    },
+    {
+      "id": "when-turnaround",
+      "title": "When a turnaround is enough — and when it is not",
+      "body": "Deciding how much board a job needs saves you hours on both sides of a commission. Use these criteria before you start placing drawings.",
+      "items": [
+        {
+          "title": "A turnaround suffices when",
+          "body": "the other artist already knows the character's personality from your brief, and the open questions are physical: silhouette, costume construction, proportions and color placement. Most outfit-building jobs and revision passes on an existing design fall here. If your only risk is 'they drew the back of the jacket wrong', three matched views plus palette notes close it."
+        },
+        {
+          "title": "You need a fuller reference sheet when",
+          "body": "the character's face acting matters — recurring expressions, a signature smirk, an age progression — or when accessories, alternate outfits or props need their own callouts. Then a turnaround is still the structural core, but the home page's full character sheet editor lets you grow the same board into an OC profile with expression drawings, a gallery and longer notes, all with the same local handling."
+        },
+        {
+          "title": "Skip the board entirely when",
+          "body": "you are the only person who will ever draw the character and you already hold every angle in your head — though even then, a saved turnaround project file is cheap insurance against your own drift six months from now."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "How to build your turnaround here",
+      "body": "Start by picking or dropping a drawing into each slot — PNG, JPEG and WebP files all work, read straight from your device with no upload step. Each placed image can be fitted and repositioned inside its area while keeping its original proportions, so a tall standing pose never gets stretched to fill a wider box; refit a slot whenever a source drawing differs in scale from the others. Rename the view captions to say what a fellow artist would look for — 'front', 'profile', 'back' — rather than leaving file names full of underscores, and give each swatch a real HEX code plus a short note about where the color goes. Before you commit, press Try sample: it loads the original courier illustration as a finished turnaround with matched views, labeled palette and production notes, so you can copy its pacing and label style instead of inventing a layout from scratch. The step-by-step walkthrough in the guide covers the same controls in more depth, including how to check hair edges and thin lines at full size before export.",
+      "items": [
+        {
+          "title": "Decision path, in order",
+          "body": "Load the sample first if you have never built a board — studying a finished one is faster than reading instructions. Going straight to your own art? Place the front view, fit it, then the side, then the back, fitting each against the previous one so heights converge instead of drifting. Write name and traits while the drawings are fresh in view; notes written from memory later are the ones that invent details."
+        }
+      ]
+    },
+    {
+      "id": "alignment-tips",
+      "title": "Align the three views before detailing",
+      "body": "Alignment is what separates a turnaround an artist can trust from three pretty drawings. Line up the top of the head and the chin across all three views before you touch costume details — when those two landmarks agree, every line between them (shoulder, elbow, belt, hem) can be read across views instead of guessed. Keep proportions consistent: if the front view is six heads tall, the side and back must be too, and a figure drawn from below will not line up honestly with a level side view, so correct inconsistent source sketches first or note deliberately exaggerated proportions in the board text. Use the board's alignment guides while placing each view, nudging with small moves rather than dragging at full speed. Finally, write notes another artist can act on: 'satchel hangs on the right hip, strap crosses the left shoulder' beats 'has a bag'. Every note should answer a question the drawings alone leave open, and every claim should live in one place on the board."
+    },
+    {
+      "id": "export-and-project",
+      "title": "Export and keep the project",
+      "body": "When the board reads well, export it as a single PNG at 3000×2000. The export contains your drawings, view labels, swatches and notes — and nothing else: no editor chrome, no watermark, no borrowed branding line. That size is large enough for a client to zoom into a boot seam or a clasp without asking you for a closer crop. Because everything is one flat image rendered from the board itself, what you checked on screen is what arrives in the file. For work that will be revised — and most characters are — also save the project file. It stores your slots, images, captions, swatches and notes as a local file you can reopen here later, refit a stronger drawing pass, update a palette and export again, all without rebuilding the board. The full build-check and export walkthrough lives in the guide, including how to verify a PNG before it reaches a client."
+    },
+    {
+      "id": "troubleshooting",
+      "title": "Troubleshooting the board",
+      "body": "Most problems with a three-view turnaround trace back to a handful of causes. Check these before blaming the tool.",
+      "items": [
+        {
+          "title": "Views sit at different heights",
+          "body": "One source drawing was exported at a different scale than the others. Refit that single slot against the guides rather than moving the aligned views; if the drawing itself is off-model, fixing it in your art program first beats compensating on the board."
+        },
+        {
+          "title": "A slot refuses a file",
+          "body": "The generator accepts PNG, JPEG and WebP. A misnamed file — a JPEG renamed to .png — or a corrupt export will not decode. Re-export from your art program as an actual PNG and place it again; if you relied on a messaging app's 'original quality' toggle, it may have silently converted the file."
+        },
+        {
+          "title": "Lines look soft in the export",
+          "body": "The board renders what you gave it, and a small thumbnail scaled up cannot restore line weight that was never captured. Start from your highest-resolution clean export. Pale fringe pixels around hair are easiest to spot against the warm artboard — check edges at full size before exporting."
+        },
+        {
+          "title": "A swatch chip looks wrong after editing the HEX",
+          "body": "HEX codes need all six characters with the leading hash. A truncated or typo'd code falls back oddly; retype the full value and the chip updates in place."
+        },
+        {
+          "title": "Sample text followed you into real work",
+          "body": "If you explored the courier first, use Start blank to clear the demonstration drawings, captions, swatches and notes before loading your own art, so no borrowed styling survives into client work."
+        }
+      ]
+    },
+    {
+      "id": "local-and-free",
+      "title": "Free, local, no strings",
+      "body": "The whole tool is free with no quota and no paid tier: every control on this board, the sample, the export and the project file, at no cost and without signing in. Processing stays in your browser — your drawings and text never leave your device, there is no upload and no account anywhere in the flow. The privacy page documents exactly how that local processing works and what the site does and does not touch."
+    },
+    {
+      "id": "next",
+      "title": "Build the views now",
+      "body": "The board at the top of this page is live and waiting: generate your character turnaround here by loading your front, side and back drawings, aligning them against the guides, and exporting the finished three-view sheet — then reopen the project file whenever the design changes."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What exactly is a three-view turnaround?",
+      "answer": "It is one character drawn as front, side and back views at a consistent height on a single board, so any artist can reconstruct the design from any angle. The sections above cover what it is for and when it beats a single pose."
+    },
+    {
+      "question": "Is this character turnaround generator really free, with no uploads or login?",
+      "answer": "Yes. Every feature — the board, the sample, export at 3000×2000 and the project file — is free with no account. All processing runs locally in your browser; your images and text never leave your device, and the privacy page has the full detail."
+    },
+    {
+      "question": "Which file types can I place, and how big is the export?",
+      "answer": "Slots accept PNG, JPEG and WebP files read from your device. The finished board exports as a 3000×2000 PNG containing your drawings, labels, swatches and notes, with no watermark or editor chrome."
+    },
+    {
+      "question": "When is a turnaround enough, versus a full reference sheet?",
+      "answer": "A turnaround covers silhouette, costume construction, proportions and color placement — usually all a commission handoff or outfit build needs. When facial acting, expressions, alternate outfits or accessory callouts also matter, grow the same board into a full sheet with the editor on the home page."
+    }
+  ]
+}

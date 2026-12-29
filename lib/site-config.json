@@ -182,6 +182,17 @@
       "copyContractRef": "copy:6d9bf1cdb14f5fd12437a35aa8ae8fef37bfa6ecfa440696dce2589d7805eeb1",
       "verdict": "not_applicable",
       "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/character-turnaround-generator/",
+      "contentKey": "character-turnaround-generator",
+      "role": "tool_variant",
+      "title": "Character Turnaround Generator — Free Three-View Maker",
+      "description": "Build a free three-view character turnaround sheet (front, side, back) in your browser. Slots, view labels, swatches and notes — no uploads, no login.",
+      "index": true,
+      "navLabel": "Turnaround",
+      "lastModified": "2026-12-29",
+      "canonical": "/character-turnaround-generator/"
     }
   ],
   "nav": [
@@ -191,9 +202,13 @@
     },
     {
       "label": "Guide",
-      "href": "/guide/"
-    }
-  ],
+    "href": "/guide/"
+  },
+  {
+    "label": "Turnaround",
+    "href": "/character-turnaround-generator/"
+  }
+],
   "navGroups": [],
   "navMore": [],
   "design": {

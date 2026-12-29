@@ -54,6 +54,20 @@ export default function GuidePage({ content, config }: PageProps) {
           </section>
         ) : null}
         <CopySections sections={rest} />
+        <section className="ss-section csg-section" data-section id="related">
+          <div className="ss-container csg-section-inner">
+            <header className="csg-section-head">
+              <h2>Need three views of the same character?</h2>
+            </header>
+            <p className="csg-lede">
+              The{" "}
+              <a href="/character-turnaround-generator/">
+                character turnaround generator
+              </a>{" "}
+              builds a free front, side and back turnaround board in your browser — the same editor, opened on its three-view turnaround preset.
+            </p>
+          </div>
+        </section>
       </main>
       <SiteFooter config={config} />
     </>
