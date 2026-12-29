@@ -6,6 +6,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Dropzone } from "@/components/Layout";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
+import { track } from "@/lib/shipsite-events";
+
+let toolUsedSent = false;
 
 const BOARD_W = 3000;
 const BOARD_H = 2000;
@@ -263,6 +266,7 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
   const [selected, setSelected] = useState<SlotId>("front");
   const [exportScale, setExportScale] = useState(100);
   const [exportBlob, setExportBlob] = useState<{ url: string; name: string } | null>(null);
+  const [exportDone, setExportDone] = useState(false);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const nameRef = useRef<HTMLInputElement>(null);
   const exportUrlRef = useRef<string | null>(null);
@@ -422,6 +426,10 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
       a.href = url; a.download = fileName;
       document.body.appendChild(a); a.click(); a.remove();
       setStatusOverride(`Exported ${fileName} — ${w}×${h} PNG (3000×2000 artboard)`);
+      if (!toolUsedSent) { toolUsedSent = true; track("tool_used", { kit: false }); }
+      setExportDone(true);
+      if (!toolUsedSent) { toolUsedSent = true; track("tool_used", { kit: false }); }
+      setExportDone(true);
       setBlankTouched(true);
     } catch {
       if (id !== revision.current) return;
@@ -614,6 +622,9 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
                   <img src={exportBlob.url} alt={`Exported sheet preview (${exportBlob.name})`} data-export-preview />
                   <a href={exportBlob.url} download={exportBlob.name} data-export-download>Download again</a>
                 </div>
+              ) : null}
+              {exportDone ? (
+                <p className="csh-export-feedback">Glad the sheet exported cleanly — if something to improve comes to mind, <a href="/contact">tell us on the contact page</a>.</p>
               ) : null}
             </div>
 
