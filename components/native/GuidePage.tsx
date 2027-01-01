@@ -53,8 +53,8 @@ export default function GuidePage({ content, config }: PageProps) {
               <a href="/character-turnaround-generator/">
                 character turnaround generator
               </a>{" "}
-              builds a free front, side and back turnaround board in your browser — the same editor, opened on its three-view turnaround preset. Making a full character handoff page with expressions and swatches? The{" "}
-              <a href="/oc-sheet-maker/">OC sheet maker</a> opens it on the OC profile preset.
+              builds a free front, side and back turnaround board in your browser — the same editor, opened on its three-view turnaround preset. Making a full character handoff page with expressions and swatches? Open the{" "}
+              <a href="/oc-sheet-maker/">ref sheet template</a> in the same editor on its OC profile preset.
             </p>
           </div>
         </section>

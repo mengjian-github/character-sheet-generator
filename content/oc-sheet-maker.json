@@ -2,102 +2,182 @@
   "title": "OC Sheet Maker — Views, Expressions & Color Palette",
   "description": "Build an OC reference sheet locally with an OC profile preset, six image slots, color swatches and notes. Edit a real sample and export a 3000×2000 PNG.",
   "h1": "OC Sheet Maker",
-  "heroText": "Drop your drawings into the slots below — the editor is already open and waiting.",
+  "heroText": "Place your drawings, try three expressions and export a PNG. Use the sample to see a finished sheet before you start.",
   "ctas": [],
   "sections": [
     {
       "id": "editor",
-      "title": "The OC profile board, already open",
-      "body": "This is the site's real browser editor, not a screenshot or a mock-up. The board is mounted with the OC profile preset active: six image slots and their file inputs, the name and traits fields, a notes area and swatches are live. The controls stay reachable on a phone-sized screen and on desktop, so you can start on whichever device holds your drawings. Nothing here is a preview of a different page's tool — this editor is the one you will use, and the worked example below shows the kind of result the same controls produce."
+      "title": "Start blank on the OC sheet maker",
+      "body": "Load Pip, the sample courier, or use drawings of your own. Arrange the views, choose expressions and save a reference you can send with an art brief.",
+      "steps": [
+        {
+          "title": "Choose the drawing that settles the most questions",
+          "body": "Imagine commissioning a picture of your character arriving home in the rain. Which hand turns the key? Does the hood hide the ears? Will the artist see a bag strap or the back of a coat? One useful drawing often answers all three. Give that angle a clear slot on the board, even if another illustration took longer to paint."
+        },
+        {
+          "title": "Give the sheet a specific job",
+          "body": "Use the OC sheet maker to answer one request at a time. For a profile icon, focus on the hairline, the shapes of the eyes and the expression you want. For a full costume, get the outline and the closures right first. Save an editable project before changing the emphasis for a second brief. That gives both artists a consistent base without asking either to search a folder of sketches."
+        },
+        {
+          "title": "Decide which version counts",
+          "body": "A character can change between a first sketch and a finished design. If the old sketch still shows the best view of the shoes, crop it to the shoes before you place it. Add a short note such as “Boots only. Use the jacket from the front view.” That prevents an older choice from quietly coming back into the drawing."
+        }
+      ]
     },
     {
       "id": "what-to-include",
-      "title": "What an OC reference sheet should include",
-      "body": "An OC reference sheet is a handoff page: it should let another artist draw your character without asking what color the hair is or which side the bag hangs on. Start with views. Front, side and back are the minimum for a full body; add a costume or detail view when a hood, sleeve, prop or boot needs its own close look. A view can be a full-body drawing or a cropped detail; what matters is that the label tells the reader what they are looking at. If the outfit has a surprising back, draw it — a back view is where most handoff errors start. Expressions come next. Choose distinct emotional beats — neutral, happy, angry, surprised, worried, a signature smirk — rather than six tiny mouth changes on the same face. Each expression should read at thumbnail size, because that is how a commissioner will scan the sheet first. The color palette is the part most often left vague. Put swatches for hair, skin, outfit and props, and give each one an editable HEX value so the next artist can match color rather than guess at 'teal-ish'. A good swatch says where it belongs: hair base, hair shadow, coat shell, coat lining, metal clasp. Notes finish the page. Write only what the drawings do not already say: material, handedness, scars, how a garment closes, what must stay consistent. A reference sheet does not need to be crowded; it needs every section to answer a question the next artist will actually have. If a section has nothing to say, leave it out or leave its slot empty rather than padding it with weak filler."
+      "title": "What belongs on an original character reference?",
+      "body": "A strong reference settles the choices you care about and leaves the artist room to interpret the rest.",
+      "steps": [
+        {
+          "title": "Draw the same outfit from three angles",
+          "body": "In the front view, show the clothing layers and the spacing between the eyes. The side view can settle how far the nose, visor or muzzle projects. Use the back for things a front view hides, such as a hood seam or the second strap of a harness. Keep the feet and the top of the skull at a comparable height so the artist can follow one feature around the figure."
+        },
+        {
+          "title": "Give each expression a reason",
+          "body": "Try a quiet face, the look just before a laugh and the moment a joke goes wrong. Keep the head angle similar across the three drawings. If the eyebrows disappear under a fringe, use the lids and cheek line to carry the change. Look at the small board in the OC sheet maker. If two faces still look alike, change one silhouette or pick a more distinct moment."
+        },
+        {
+          "title": "Map each swatch to a material",
+          "body": "A dark blue can mean hair, leather or shadow. In the OC sheet maker, arrange your base colors in the same order as a short list in the notes, such as “Hair, coat, bag, buckle.” Read the values from a flat color layer in your drawing program. An eyedropper placed on the edge of a painted highlight can give you a pale color that barely appears anywhere else in the outfit."
+        },
+        {
+          "title": "Identify the nonnegotiable detail",
+          "body": "Choose the one correction you would hate to request after the painting is finished. Write it as a concrete instruction. “Two copper studs in her left ear” works even when the figure turns away. “Studs on the right” depends on where the viewer stands. This distinction also helps if your character has a missing horn, a single glove or a patch over one eye."
+        }
+      ]
     },
     {
       "id": "worked-example",
-      "title": "Worked example: the courier on an OC profile",
-      "body": "Press Try sample and the board loads an original OC profile of a mint-haired bicycle courier in an orange raincoat. The image slots fill with the sample's own art: a front view, a side view, a back view, an expression area and a costume detail area, each sitting in its labeled slot rather than dropping in as one flattened picture. The name and traits fields carry the courier's short identification, and the notes field holds production reminders — where the bag strap crosses, how the raincoat closes, which details should stay fixed between drawings. The palette area holds the sample's swatches, with the coat chip among them. The sample is not a locked image; every field you see can be changed. Do not just look at it. Change the coat swatch to a deeper orange and the chip recolors on the board; change the hair swatch to a cooler mint and the palette now describes a different version of the same character. Edit one view caption to 'profile, walking' and the label updates in place. Add a line to the notes, then clear a single note to see how the text area takes edits. This is the same behavior your own OC sheet will have. Once you have handled the sample, replace the courier's drawings with your own files; the layout, labels and swatches you just edited remain the model for your character. If an edit does not show on the board, check that you changed the swatch field rather than the caption text — the board reads the swatch value, not a note about it."
+      "title": "Try a handoff with Pip, the courier",
+      "body": "Choose Try sample to see six filled slots. Save your current project first if you have already placed artwork.",
+      "steps": [
+        {
+          "title": "Read the board in ten seconds",
+          "body": "Look away from the labels. Identify Pip by the mint hair and orange coat, then pick out the side view and the three faces. Imagine you have to draw the courier waiting at a crossing. Which face would you choose? If you can make that decision at a glance, the expression row is doing its job. Try the same test later with your own sheet."
+        },
+        {
+          "title": "Test a change that is easy to miss",
+          "body": "Find the orange value #F4A259 and the mint value #79D8B2 in the palette. Change one swatch and compare the board with the drawings. The OC sheet maker updates the color key while the original pixels keep their color. If you want a blue coat in the final art, replace the orange drawing or explain the alternate color in the notes before you send the sheet."
+        },
+        {
+          "title": "Hand a friend one drawing prompt",
+          "body": "Ask for a quick sketch of Pip looking back over one shoulder. Notice where the reader has to guess. A good follow-up might be a clearer rear view of the collar or a note about which way the fringe falls. In the OC sheet maker, read the note about the green satchel on Pip’s right hip. Cover the note with your hand and check whether the same detail is clear from the drawings alone."
+        }
+      ]
     },
     {
       "id": "four-steps",
-      "title": "Four steps from local images to exported PNG",
-      "body": "The board is built for drawings you already have. These four steps take a folder of local images to a finished PNG, in the order the editor expects.",
+      "title": "From loose sketches to a commission file",
+      "body": "Open a blank OC profile in the OC sheet maker when you are ready to work with your own character.",
       "items": [
         {
-          "title": "1. Start from your own drawings",
-          "body": "Gather the views, expressions and detail shots you want on the page. Click 'Start blank' for a clean board so no sample art remains. If you are still deciding what belongs on the sheet, use the list in the section above as a packing list before you touch the editor."
+          "title": "Prepare the files",
+          "body": "Start with PNG, JPEG or WebP images. Remove the unused margin around a tiny face in your drawing app before you import it. Keep a little room around ears and hair so a later adjustment can move the figure without losing the tips. Clear names such as “Vale front winter” and “Vale back winter” help prevent a similar summer outfit from slipping into the set."
         },
         {
-          "title": "2. Place PNG, JPEG or WebP files",
-          "body": "Add files with each slot's file picker or drag and drop them into the slots. PNG, JPEG and WebP all work. Leave a slot empty if you lack that view or expression; an empty slot stays visibly empty and is better than a stretched or invented drawing. Fit each placed image inside its area without changing its proportions."
+          "title": "Place each view once",
+          "body": "Choose Front, Profile / Side and Back in turn and select the matching files. Check the name beside each slot before you adjust anything. On a phone, start with the hardest view to recognize while you can still see its thumbnail clearly in the file picker. If your design has only a front drawing, leave the other slots empty and describe the missing angles in your brief."
         },
         {
-          "title": "3. Label, color and annotate",
-          "body": "Rename view captions to what an artist should look for — 'front', 'profile', 'back', 'smirk', 'coat lining' — and enter the character name and traits. Set each swatch to the color it names, and write notes that answer questions the drawings leave open."
+          "title": "Align a landmark",
+          "body": "Select the side drawing in the OC sheet maker. If the head is a little smaller than it looks from the front, try moving Scale from 100% to 105%. Adjust the vertical offset until the eyes sit near the same level. Check the soles again. When the head fits but the shoes drift, revisit the proportions of the drawing before changing the other two slots."
         },
         {
-          "title": "4. Export the finished sheet",
-          "body": "When the board reads cleanly, export it as a single PNG. The file contains your placed art, labels, swatches and notes. Check the downloaded file before sending it to a commissioner or another artist."
+          "title": "Keep the notes short",
+          "body": "Use the character name to distinguish related designs. Put a compact description like “Night messenger, winter uniform” in Traits. Reserve Notes for information that changes a drawing decision. For example, “Jacket stays open when seated. Satchel hangs from the left shoulder.” Look at the words on the board itself. Shorten a sentence if its last useful word gets lost."
         },
         {
-          "title": "Parameters to set",
-          "body": "Name, traits, slot captions, swatch values, notes, and the export format. The board is the same editor throughout; changing a parameter updates the exported sheet, not a separate preview."
+          "title": "Produce two different files",
+          "body": "Choose Save project (.json) in the OC sheet maker to keep the arrangement and images editable. Then use Export PNG to create a flat sheet for the artist. Open the PNG separately to check it. Give the two files a common date or revision number so you can find the right project when someone asks you to shift a face or add an accessory."
         }
       ]
     },
     {
       "id": "preset-comparison",
-      "title": "OC profile vs three-view turnaround vs expression sheet",
-      "body": "The three presets are not three skins of the same board; they answer different questions for someone drawing your character. The OC profile answers 'who is this character, on one page?' It combines views, expressions, palette and notes into a balanced handoff sheet, so a commissioner can see silhouette, face, color and written intent without juggling files. Choose it when you need a general reference page and do not yet know which single aspect will cause trouble. The three-view turnaround answers 'what does this outfit look like from every side?' It concentrates on front, side and back views at a consistent height, which is what a costume builder or model-sheet artist needs. Use it when the open questions are construction: seams, closures, hem length, where a strap crosses the back. The expression sheet answers 'how does this character feel?' It gives faces room to be large and readable, so a signature smirk or worried brow does not shrink to a thumbnail. Use it for comics, animation, roleplay art or any job where acting matters more than costume. On this page the OC profile is selected because it is the widest handoff: it can hold a view, a face, a swatch and a note on the same board, and you can leave areas empty when the job does not need them. If you are unsure which to pick, ask what the next artist is most likely to get wrong. If the answer is 'the whole design', choose OC profile; if it is 'the back of the coat', choose turnaround; if it is 'the face', choose expression sheet. If you later find that only one question remains, a dedicated preset is often cleaner than cramming everything onto a general sheet."
+      "title": "Which preset fits the job?",
+      "body": "OC profile is selected when the page opens. Pick a layout by imagining which part the reader will look for first.",
+      "steps": [
+        {
+          "title": "Use OC profile for a new introduction",
+          "body": "A comic artist meeting the cast for the first time needs a quick sense of personality as well as proportions. Keep the full figures and faces together. Give the outgoing character a wide grin and the quieter one a smaller gesture. An easy test is to cover the name and see if someone can still pair each character with the right line of dialogue."
+        },
+        {
+          "title": "Switch to Turnaround for construction",
+          "body": "An artist drawing a figure from several camera angles needs the shape to hold together. Switch to Turnaround in the OC sheet maker and compare the shoulder seam, waist and cuffs across all three views. A tail that begins at the belt in profile should emerge from the same height at the back. Keep a separate project if you change the pictures or notes for this purpose."
+        },
+        {
+          "title": "Try Expression sheet for a reaction set",
+          "body": "Choose the expression preset in the OC sheet maker when the reader needs to distinguish feelings at a small size. Ask a friend to describe each expression in a word. If a nervous smile reads as delight, try an asymmetrical brow or a tenser jaw in the source artwork. Keep the face size consistent so the drawing carries the emotion."
+        }
+      ]
     },
     {
       "id": "export-checks",
-      "title": "Export checks, common misalignment and transparent backgrounds",
-      "body": "Run this check before you send the sheet. It catches the errors that are easy to miss while you are still moving drawings around.",
+      "title": "A quick check before you send the PNG",
+      "body": "Open the download in a separate image viewer. This is the file a client, collaborator or illustrator will actually see.",
       "items": [
         {
-          "title": "Pre-send checklist",
-          "body": "Needed slots are filled or deliberately left blank; head height and eye lines line up across turnaround views; no pose is squashed or stretched; swatches match the artwork they describe; notes are legible at full size and name the details that matter."
+          "title": "Read it on a small screen",
+          "body": "Fit the whole image to the width of a phone and find the character name, the main view and the expression row. Then zoom in until you can read the notes. If you keep searching for the same detail, crop the relevant image more closely or bring that detail to the start of the notes. Fine line art may need more space than a bold silhouette."
         },
         {
-          "title": "Common misalignment",
-          "body": "Misalignment usually starts with one view scaled differently from the others. Compare the top of the head and the chin first, then the shoulder, belt and hem. If a placed drawing is cropped or stretched, refit it inside its slot rather than dragging a corner; a slightly smaller drawing that keeps its proportions reads better than a full slot that distorts the character. Check props and accessories across views too — a bag that hangs on the left in front and the right in profile is a handoff error, not a style choice."
+          "title": "Check the edges at full size",
+          "body": "Zoom in on hair tips, transparent ribbons and white markings. A transparent source lets the light board show through, while a JPEG with a white background keeps its rectangle. The OC sheet maker exports the finished board as one image. To remove a visible box, clean the original background in your art program and place a transparent PNG in that slot."
         },
         {
-          "title": "Transparent backgrounds",
-          "body": "If a source drawing has a transparent background, place it and look at how its edges sit on the board; a pale line, light hair edge or drop shadow can disappear against a light area. The exported sheet is a flat image of the board, so what you see behind the drawing is what you get. If the intended background matters, say so in the notes rather than assuming the next artist will infer it."
+          "title": "Match the file size to its use",
+          "body": "At 100% the OC sheet maker produces a PNG measuring 3000 × 2000 pixels. A 75% export gives 2250 × 1500, while 50% gives 1500 × 1000. A smaller file can be handy for a quick review. Check the full version if someone will sample colors or inspect a clasp. Enlarging the output cannot recover a buckle that was already blurry in the source."
         },
         {
-          "title": "Final size check",
-          "body": "The export is a 3000×2000 PNG with no editor chrome and no watermark. Open the downloaded file once at full size and zoom to a face, a hand and a hem before sending it. Take one last pass at the notes: rewrite any line that describes what the drawing already shows, and keep the lines that answer a real question."
+          "title": "Try a revision before the deadline",
+          "body": "Save your project, then reopen it in the OC sheet maker and inspect the side view. Check the crop and offsets, confirm the palette order and choose the export size again. Make one change and export a second image under a distinct name. Compare both PNGs side by side to make sure the requested change is the only visible difference."
         }
       ]
     },
     {
       "id": "local-privacy",
-      "title": "Permissions, local processing and FAQs",
-      "body": "Arranging images, editing text and swatches, and exporting all run in your browser on this device. Your image files and the text you type are not uploaded to a server; the editor reads the files you choose and keeps the work on the page. There is no account to create. File pickers only read the files you choose. You can confirm the boundary yourself: open DevTools, watch the Network panel while you place a file, edit a swatch and export, and you will not see your images or text travel to us. The [privacy page](/privacy/) explains this in more detail."
+      "title": "What travels with your project?",
+      "body": "The OC sheet maker arranges your files in this browser. You decide which copy to share. Read the [privacy page](/privacy/) for details.",
+      "steps": [
+        {
+          "title": "Share a reference with a collaborator",
+          "body": "The PNG includes what you can see on the board, including identifying details you typed in the notes. Check for private contact information, an unreleased name or a reference image you only have permission to use privately. If a client needs a public version, make it from a separate copy of the project and check the resulting image one more time."
+        },
+        {
+          "title": "Keep an editable copy for yourself",
+          "body": "The project file includes placed images along with their positions, the chosen preset, the colors and your notes. Treat it like a folder of source material. Keep a backup before resetting the board or changing devices. To work elsewhere, move the saved file to the other device and use Open project in the OC sheet maker. Keep your layered drawings separately."
+        }
+      ]
     },
     {
       "id": "related",
-      "title": "Related tools and next steps",
-      "body": "Three pages take the same work further: the [general character sheet maker](/) for a differently focused board, the [character turnaround generator](/character-turnaround-generator/) for a dedicated three-view sheet, and the [Character Sheet Guide](/guide/) for deeper turnaround, expression and palette advice. When your drawings are ready, return to the board on this page and [Start blank on the OC sheet maker](#editor) to place them."
+      "title": "Where to take your OC next",
+      "body": "Revisit [Start blank on the OC sheet maker](#editor) for help choosing a view for a new brief. The editor above holds your current arrangement.",
+      "steps": [
+        {
+          "title": "Choose the next question",
+          "body": "If the outfit reads well but the character feels stiff, ask for a rough action pose before commissioning a finished illustration. If the pose works but the side view keeps changing, use the [character turnaround generator](/character-turnaround-generator/) to focus on the overlap between clothing and limbs. A small test now can save a redraw after the colors are in place."
+        },
+        {
+          "title": "Build a set for a recurring cast",
+          "body": "The [general character sheet maker](/) gives you a place to set up the next member of the cast. Keep the same palette order and view order across characters. Use the [Character Sheet Guide](/guide/) for more help with angles and expressions. When a single outfit changes, reopen the matching project and replace only the affected views."
+        }
+      ]
     }
   ],
   "faq": [
     {
-      "question": "Does the OC sheet maker draw missing views or expressions for me?",
-      "answer": "No. It lays out art you already own; missing slots stay visibly empty. Nothing here generates new drawings or calls an AI model."
+      "question": "Can I make an OC sheet with just one drawing?",
+      "answer": "Yes. Place the drawing in the matching slot and leave the other spaces empty. This editor arranges your artwork. It does not draw missing views."
     },
     {
-      "question": "Can I keep a board and update it later?",
-      "answer": "Yes. Save the project file locally and reopen it here later to refit a drawing, change a swatch or update notes before exporting again."
+      "question": "Can the artist edit the PNG as a project?",
+      "answer": "The PNG is a flat image. Keep your saved project file for layout changes. To edit individual lines or layers, use the original drawing file in your art app."
     },
     {
-      "question": "What should I do if a file will not load?",
-      "answer": "Re-export the drawing from your art program as a fresh file and place it again. A corrupt or unsupported file is refused rather than forced into the slot."
+      "question": "Why does one file refuse to open?",
+      "answer": "Check which control you used. The image slots take PNG, JPEG or WebP files, while Open project expects a project saved by this editor. If the drawing still fails, save a fresh PNG from the original and try that copy."
     }
   ]
 }
