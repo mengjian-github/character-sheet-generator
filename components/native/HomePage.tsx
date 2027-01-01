@@ -38,6 +38,10 @@ export default function HomePage({ content, config }: PageProps) {
             <p className="csg-lede">
               <InlineText text={content.heroText ?? ""} />
             </p>
+            <p className="csg-lede">
+              Need a full handoff board with expressions and swatches? Open the{" "}
+              <a href="/oc-sheet-maker/">ref sheet template</a> in the same editor on its OC profile preset.
+            </p>
           </div>
         </section>
         <CopySections sections={sections} idFor={(id) => (id === "tool" ? "editor-guide" : id)} />

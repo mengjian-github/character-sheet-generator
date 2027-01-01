@@ -2,104 +2,247 @@
   "title": "How to Make a Character Reference Sheet — Step-by-Step Tutorial",
   "description": "Learn how to make a ref sheet step by step: pick the views, draw or collect them, lay them out in the editor, write traits and palette notes, and export a clean 3000×2000 PNG.",
   "h1": "How to make a character reference sheet",
-  "heroText": "The short answer: pick the views your sheet needs, draw or collect them, lay them out on the board in the editor below, write traits and palette notes another artist can actually use, then export and verify the PNG. The tutorial below walks through each of those five steps with a worked example you can reproduce right in the editor.",
+  "heroText": "Learn how to make a character sheet by building a five-view board for Pip, a bicycle courier. Start with the editable example above. Keep three body views, choose two expressions, check the strap and save a picture another artist can follow.",
   "sections": [
     {
       "id": "what-is",
-      "title": "What a character reference sheet is (answer first)",
-      "body": "A character reference sheet is a single organized board — drawings plus labels plus a palette plus notes — that lets another artist redraw the same character consistently. Instead of describing your character in words and hoping the reader imagines the same face, you hand over one image that shows the front, side and back of the character, a few key expressions, the exact colour values, and the traits that must not drift.",
+      "title": "Decide what the next drawing needs to show",
+      "body": "A reference sheet collects views and notes that let another artist keep a design consistent across drawings. Begin with one scene. Pip has just arrived at the wrong address, checked the label and turned around to leave.",
+      "steps": [
+        {
+          "title": "Write one drawing question",
+          "body": "If you are learning how to make a character reference sheet, begin with a question another artist could answer from the finished board. Where does the bag sit when Pip turns away? A front portrait might show the diagonal strap beautifully and still leave the fastening a mystery. A rear sketch can settle the question in seconds."
+        },
+        {
+          "title": "Tell permanent details apart from the scene",
+          "body": "The courier keeps the same coat, bag and hair across the scene. The shape of a wet sleeve can change when an arm reaches out. Circle the parts that must stay consistent in your own sketchbook, then decide which panel will show each part most clearly. Use the notes for details too small to read from the picture alone."
+        },
+        {
+          "title": "Decide what can wait",
+          "body": "The bicycle may need its own reference, but the person drawing a close-up of the delivery label needs to know which hand holds it. Pick the drawing that makes that action clear. A page of unrelated equipment can push the important cuff detail into a corner where no one will see it."
+        }
+      ],
       "items": [
-        "**Front, side and back views** — the three angles every artist needs to keep proportions and costume details consistent.",
-        "**Expressions** — two or three faces that show how the character emotes, so a comic or animation panel matches your intent.",
-        "**Named HEX swatches** — the exact colour codes for hair, skin, clothing and accents, so nobody guesses \"a sort of teal\".",
-        "**Traits** — height, build, age line, distinguishing marks, written where the drawings can't show them.",
-        "**Material notes** — how the raincoat folds, whether the satchel is leather or canvas, where the freckles sit."
+        "Front silhouette",
+        "Profile depth",
+        "Back fastening",
+        "Expression change",
+        "Color cues"
       ],
       "body2": "Everything on the sheet exists to answer one question for a stranger: \"if I draw this character tomorrow, will it look like the same character?\" If a detail on the board doesn't serve that question, it's decoration; if a detail the artist will need is missing, it's a gap you'll be asked about later."
     },
     {
       "id": "pick-views",
-      "title": "Pick the views your sheet needs",
-      "body": "Start by deciding what the sheet is for, because that decides the views. A costume design sheet needs full front, side and back. A comic character needs the three views plus expressions. A simple mascot used in one pose may need only a front view and one expression — a sheet with slots nobody uses is harder to read than a tighter one.",
+      "title": "Pick the smallest useful set of views",
+      "body": "A front view, a profile and a back view are a good starting set when the next drawing includes a turn. A pair of close-ups can show how a fixed design changes with emotion.",
+      "steps": [
+        {
+          "title": "Imagine where the camera goes",
+          "body": "For a scene that begins at the front gate and ends looking down the street, sketch the opening and closing frames on scraps of paper. Mark the character’s visible side in each frame. A bag hidden by the torso in the opening can become the main shape in the last shot. Give that side its own clear reference."
+        },
+        {
+          "title": "Put the face to work",
+          "body": "Draw one quiet expression and one reaction that actually occurs in your scene. In our example the first face is intent on the address. The second registers surprise. Keep the head facing the same direction in both. Moving a brow or changing the space between the lips will be much easier to compare."
+        },
+        {
+          "title": "Consider who is receiving the sheet",
+          "body": "A costume designer looking at how a strap passes under a collar needs different pictures from an illustrator drawing a tiny avatar. Ask for the final crop before polishing an angle. When someone asks how to make a character reference sheet useful for more than one artist, separate the shared views from close-ups needed for only one job."
+        }
+      ],
       "items": [
-        "**Three views (front, profile/side, back)** — the default for any character someone else will draw repeatedly.",
-        "**Two expressions** — one neutral-adjacent and one strong (laughing, shouting, worried) is usually enough to set the range.",
-        "**Skip a view only deliberately** — if a slot stays empty, the editor leaves it visibly empty on the export, which reads as \"not specified\" rather than an error."
+        "Full rotation",
+        "Portrait brief",
+        "Special detail"
       ],
       "body2": "Write the decision down before you draw: it keeps you from redrawing a back view at midnight that no one asked for, and it tells a collaborating artist which angles you vouch for."
     },
     {
       "id": "draw-views",
-      "title": "Draw or collect your views",
-      "body": "You can draw the views fresh, or collect existing drawings you already have of the character and assemble them. Most ref sheets are assembled from sketches the artist already made — the sheet is organization, not new drawing.",
+      "title": "Prepare the source drawings before placing them",
+      "body": "Three different sizes of paper can make figures of identical height appear unrelated. Give the views a common baseline and similar margins before exporting individual pictures.",
+      "steps": [
+        {
+          "title": "Draw landmarks across the page",
+          "body": "To see how to make a character sheet read as a single figure turning, give the three drawings a common ground line. On a separate working layer, extend horizontal lines from the top of the head, the eyes, the hips and the soles. Turn the figure while keeping those landmarks in mind. A bent leg may rise above the baseline even though the planted foot stays in place. Make that choice deliberate."
+        },
+        {
+          "title": "Trace the strap with a finger",
+          "body": "Start at the shoulder on the front view. Follow the line to the opposite hip. Find the same hip on the side and rear drawings. If the strap crosses the wrong way on one of them, correct the sketch before you begin adjusting the layout. Rotating a person changes what you see of the bag. It stays attached to the same side of the body."
+        },
+        {
+          "title": "Prepare a clean set of image files",
+          "body": "Save each view as a separate PNG, JPEG or WebP image. Open each file once. Look for accidental crop marks, missing lines and a background layer that hides a shoe. Keep the editable artwork in your drawing program. The board will help you arrange the views, while corrections to the linework belong in those original files."
+        }
+      ],
       "items": [
-        "**Match head height and eye lines across views** — the front, side and back should stand at the same scale, or the sheet contradicts itself.",
-        "**Keep each view on a plain background** — the editor composes the images onto one board; a transparent or plain PNG, JPEG or WebP drops in cleanest.",
-        "**Draw a little larger than you need** — the editor fits each image into its slot without distortion, but a crisp source beats a scaled-up thumbnail.",
-        "**Collect expressions separately** — export or save each expression as its own file so you can slot them independently."
+        "Head line",
+        "Eye line",
+        "Hip line",
+        "Sole line"
       ],
       "body2": "One habit worth more than polish: name your files before you start (front.png, side.png, back.png, expr1.png). The editor fills empty slots in the order you drop them, so an ordered folder turns into an ordered board with no re-shuffling."
     },
     {
       "id": "layout",
-      "title": "Lay the sheet out in the editor",
-      "body": "Open the editor on this page (or from the [turnaround generator page](/character-turnaround-generator/)) and choose a preset layout first: **OC profile** for a compact character card, **Turnaround** for the full three-view board, **Expression sheet** for faces. The preset decides how many view slots the board has and how they're arranged, so the layout work is already done.",
+      "title": "Arrange the board in the editor above",
+      "body": "Start from the OC profile layout for the mixed sheet in this lesson. If the brief is strictly front, side and back, the [turnaround generator page](/character-turnaround-generator/) opens with three similarly sized panels.",
+      "steps": [
+        {
+          "title": "Try the layout before adding your files",
+          "body": "Learn how to make a character sheet with a mix of faces and full figures by adapting a finished example. Choose Try sample and compare the supplied drawings with the list you made. Change the preset to Turnaround to see the three full figures together. Change it again to Expression sheet to inspect the faces. Finish on OC profile for a board where one large drawing introduces the character."
+        },
+        {
+          "title": "Work through the slots in order",
+          "body": "Save your work before choosing Start blank. Add a front image first. Check its filename under Front, then add the profile and back. The remaining openings accept expressions. If you have only one face to add and no body views, plan the order before importing several files together. The next empty slot determines which panel receives an image."
+        },
+        {
+          "title": "Move one picture at a time",
+          "body": "Choose the occupied slot you want to adjust and open More options. Change its scale in a small increment. Compare the position of the eyes with the neighboring view, then change the horizontal or vertical placement. If you keep losing a foot while trying to align the eyes, inspect the proportions of the original drawing."
+        }
+      ],
       "items": [
-        "**See it filled first:** press **Try sample** to load the sample character and see what a finished board looks like; press **Start blank** to clear it for your own character.",
-        "**Drop your views in:** drag PNG, JPEG or WebP files onto the drop area (or use **Choose images**) — they fill the view slots in order, and you can drop files directly onto a single slot to place just that one.",
-        "**Fit without distortion:** each image is fitted into its slot preserving its aspect ratio; nudge with the X/Y offset and Scale controls in More options if a crop sits wrong.",
-        "**Name and describe:** fill the Character name, Traits and Notes fields — they render as text on the exported board, under the views they describe.",
-        "**Set the palette:** in More options, enter your HEX swatches as a comma-separated list; the valid 6-digit codes render as named colour chips on the board.",
-        "**Clear a slot by mistake:** the small × on a view chip removes that image; the slot then stays empty on purpose."
+        "Preview the supplied board",
+        "Choose a preset",
+        "Identify the first opening",
+        "Check the labels",
+        "Adjust the scale",
+        "Inspect the edges"
       ],
       "body2": "The board updates as you change anything, so layout is a loop of look-and-adjust rather than a one-shot export: place, glance, nudge, place. Nothing is uploaded at any point — the composition happens in your browser."
     },
     {
       "id": "traits-palette",
-      "title": "Write traits and palette notes artists can use",
-      "body": "The drawings carry shape; the text fields carry everything shape can't show. Write them as instructions to a stranger, not as diary entries about the character.",
+      "title": "Write a note that changes what someone draws",
+      "body": "Keep one line for identity and another for features that need an explanation. Label swatches by what they belong to in the drawing.",
+      "steps": [
+        {
+          "title": "Replace an adjective with a visible habit",
+          "body": "“Always in a hurry” can lead to several interpretations. “Leans forward with one hand on the bag strap” gives the illustrator a pose. For a turnaround, keep a neutral stance in the drawings and put the habit into the notes for an action scene."
+        },
+        {
+          "title": "Choose colors from the base design",
+          "body": "Pick a coat, bag and accent color from an unshaded version of the artwork. Write the six-digit HEX codes with their leading number signs in the palette field. Compare the chips above the drawings. If a color vanishes, look for a missing digit or a typed letter outside A through F."
+        },
+        {
+          "title": "Describe the exception",
+          "body": "A reflection on a green bag might look almost white. A night scene could make the orange coat look brown. Record which base colors should return in daylight. This is a useful way to teach a collaborator how to make a character reference sheet work across a sequence of scenes with different lighting."
+        }
+      ],
       "items": [
-        "**Traits:** the facts a drawing can't settle — age, height relative to something, build, one or two permanent marks (\"freckles across the nose\"). Two lines, not a biography.",
-        "**Notes:** material and behaviour — \"waxed canvas raincoat, hood folds bulky\", \"green satchel worn on the right hip\", \"posture: leans forward when she rides\". This is where costume logic lives.",
-        "**Palette:** six-digit HEX codes only, comma-separated (the editor draws chips for the valid ones). Order them meaningfully — hair, skin, main garment, accent, shadow — and an artist reads them in your order of importance.",
-        "**Name:** the character's name as it should be captioned on the sheet, exactly as you want it spelled."
+        "Occupation",
+        "Posture",
+        "Main colors",
+        "Exceptions"
       ],
       "body2": "Test the text by the stranger rule: hand the sheet to someone who has never seen the character and ask what they'd get wrong without it. Whatever they get wrong belongs in Traits, Notes or the palette — not in a follow-up message."
     },
     {
       "id": "worked-example",
-      "title": "A worked example, start to finish",
-      "body": "The sample character in the editor is a mint-haired bicycle courier, and this section is the exact recipe for her sheet — every value below is a real input you can enter in the editor right above, then change into your own character. Press **Try sample** to see the finished board, or follow the steps to build it by hand from **Start blank**.",
+      "title": "Make Pip’s five-view delivery board",
+      "body": "Try sample loads six drawings. For this exercise, clear Expression 3 after loading Pip. Leave the three body angles and the first two expression drawings in place. Use the 100% export size for the check below.",
+      "steps": [
+        {
+          "title": "Check the courier before changing details",
+          "body": "The sample starts with a name, an age and a description of a quick courier. Inspect the full front drawing and follow the strap. Compare the two remaining faces. Decide which one you would use when Pip first looks at the label. If you want to compare your own reaction sketch, save the sample project before replacing a face."
+        },
+        {
+          "title": "Count the occupied labels",
+          "body": "You should now see Front, Profile / Side, Back and two occupied expression slots. The third face is intentionally blank for this version. Its empty label gives you a quick way to tell this exercise apart from the untouched sample. If the tool still says six views, use the clear control on the third expression and check again."
+        },
+        {
+          "title": "Give the sheet a story test",
+          "body": "Wondering how to make a character sheet useful when the courier moves? Ask someone to draw Pip at the doorway with the bag open. Can they choose a side for the flap and a hand to lift it? If the board leaves that action uncertain, use the notes to specify how the flap opens. A helpful correction solves a drawing decision that the pictures leave open."
+        }
+      ],
       "items": [
-        "**Views — three plus two expressions:** front, profile/side and back full-body drawings, plus two expression portraits (neutral and laughing). Five images, dropped in slot order; preset **OC profile**.",
-        "**Name:** `Pip` — short, so the caption stays on one line at export scale.",
-        "**Traits:** `Courier · 22 · quick on her feet` — role, age, one behavioural line. Exactly what a comic artist needs for a caption panel.",
-        "**Palette:** `#F4A259, #79D8B2, #F2D0A4, #C9301C, #165B4E` — orange raincoat, mint hair, sand satchel canvas, red accent (bike frame), dark teal shadow. Five chips, in importance order.",
-        "**Notes:** `Waxed canvas raincoat. Green satchel on right hip. Freckles.` — three material facts, each one a thing a drawing alone could get wrong."
+        "Sample loaded",
+        "Five occupied panels",
+        "Two faces retained",
+        "Strap checked",
+        "Original size"
       ],
       "body2": "The expected output is a 3000×2000 PNG board: the five views in their slots, Pip's name captioned, the traits line under it, the five palette chips with their HEX codes printed, and the notes rendered beside the palette. To check it, open the exported PNG at 100% zoom and confirm: every caption and chip is present and legible, the views sit in their slots without cropping, and no editor UI (buttons, sliders, chips controls) has leaked into the image — the export draws only the board. If something looks off, fix it in the editor and export again; the export always reflects the current board."
     },
     {
       "id": "export-verify",
-      "title": "Export and verify the PNG",
-      "body": "Press **Export PNG** and the editor composes the current board to a PNG in your browser — at 100% export scale that is 3000×2000 pixels; the scale select offers 50–200% if you need a smaller or larger file. The file downloads directly; nothing was uploaded to make it, so it needs no upload to leave either.",
+      "title": "Check both the image and the editable copy",
+      "body": "Send the finished picture for review and keep an editable copy for yourself. These two files answer different needs.",
+      "steps": [
+        {
+          "title": "Save a working version first",
+          "body": "Open More options and use Save project. The resulting JSON contains the arranged images, the labels you typed and the placements. Name it so you can identify the five-view exercise. Projects can contain the picture data itself. Treat a saved project as carefully as you would the folder of original artwork."
+        },
+        {
+          "title": "Open the image outside the editor",
+          "body": "Choose Export PNG, locate the saved image and open it in a viewer. At the default size the image should measure 3000 by 2000 pixels. Inspect it at full size, then reduce it to the width a recipient might see in a message. Look at the palette labels and the last line of the notes in both views."
+        },
+        {
+          "title": "Practise a revision",
+          "body": "Use Open project with the JSON and check that the third expression is still empty. Add one more drawing or revise one note. Save a separate copy and compare the two pictures. Anyone learning how to make a character sheet for client revisions will benefit from being able to restore the approved version without reconstructing it from memory."
+        }
+      ],
       "items": [
-        "**Check it at 100%:** open the PNG in an image viewer at actual size and read the captions and HEX chips — if you can't read them at 100%, an artist can't either.",
-        "**Check the empty slots:** a deliberately empty view renders as a labelled empty slot, which is correct; a view you meant to fill but didn't also renders that way, so look twice.",
-        "**Check the colour:** compare the on-screen board and the exported PNG side by side; the export uses the same palette values, so a mismatch means a typo in a HEX code."
+        "Project saved",
+        "Picture inspected",
+        "Revision tested"
       ],
       "body2": "PNG is the right container for a ref sheet because it is lossless: the W3C PNG specification defines the format if you need the details of why ([PNG spec](https://www.w3.org/TR/PNG/)). If an export misbehaves or you hit a bug the steps below don't cover, tell us through the [contact form](/contact/) — include what you expected and what you got."
     },
     {
+      "id": "pose-test",
+      "title": "Try one new pose before calling the board finished",
+      "body": "Ask a second reader to make a quick thumbnail. Give them the board and a sentence describing the next action. In this case, Pip is leaning over the bicycle to put a letter in a different pocket.",
+      "steps": [
+        {
+          "title": "Inspect the silhouette first",
+          "body": "Cover the interior details of the rough drawing with your hand. Can you tell which way Pip is facing from the head, coat hem and angle of the back? If the pose looks stiff, compare the neutral stance in the reference with the task in the scene. A standing model shows proportions. It does not prescribe the angle of the shoulders in every action."
+        },
+        {
+          "title": "Check the parts that overlap",
+          "body": "In a bent pose the front of the coat may hide the strap. Follow the visible fragment up to the shoulder and down to the bag. You should be able to imagine the covered piece joining those ends naturally. If the path makes a sharp turn behind the elbow, look again at the rear view and the strap position before you redraw the arm."
+        },
+        {
+          "title": "Find a detail to simplify",
+          "body": "A row of tiny fasteners might work in a large illustration and vanish in a comic panel. Compare two thumbnail sketches, one with every fastener drawn and one with only the top and bottom marks. Decide whether the simpler version still feels like the same coat. Mention the approved shortcut in the brief if several artists will draw the character."
+        },
+        {
+          "title": "Turn feedback into a specific change",
+          "body": "Suppose the reader asks whether the flap opens towards the body. Write “Flap folds away from the body” and add a small side sketch if that motion matters later. Give the same drawing task to someone else. When the new reader can place the open flap confidently, you have a useful test of the revision."
+        },
+        {
+          "title": "Save the check with the work",
+          "body": "Store the rough action sketch alongside the approved reference and project file. The sketch records how to apply the design to a moving figure. Later you can compare a new pose with both the neutral drawings and an example of a decision the team already made."
+        }
+      ]
+    },
+    {
       "id": "mistakes",
-      "title": "Common mistakes and fixes",
-      "body": "Most ref-sheet trouble is one of a handful of known shapes. Find yours, apply the fix, and the sheet recovers in seconds — no redraw needed.",
+      "title": "Fix the part that changed unexpectedly",
+      "body": "Begin with the smallest test that separates an artwork problem from an arrangement problem.",
+      "steps": [
+        {
+          "title": "The image will not open",
+          "body": "Try opening that exact file in a local viewer. If the image cannot be read, export a fresh copy from the drawing application. Test one picture before adding the rest. A working source helps you tell a damaged file apart from an unexpected place on the board."
+        },
+        {
+          "title": "One view looks tiny",
+          "body": "Compare the blank space around that drawing with the other views. Trim stray margins in the source or select the occupied slot and adjust its scale. Check the hands and feet after every change. If the pose has a wide prop, keeping a little extra space around the figure can be the right choice."
+        },
+        {
+          "title": "The text stops short",
+          "body": "Put the essential instruction first. Export a new picture and inspect the notes panel again. If the name or coat description needs three lines of explanation, keep a separate written brief. A short note beside the drawing is easier to use while sketching."
+        },
+        {
+          "title": "The next artist keeps asking the same question",
+          "body": "Draw the missing close-up or change one note so it answers that question directly. Save a new version. The clearest lesson in how to make a character reference sheet comes from watching another person use it to finish a drawing without guessing at a detail you meant to specify."
+        }
+      ],
       "items": [
-        "**Undecodable or corrupt image** — if a dropped file can't be read as an image, the editor tells you and skips it. Remove the broken file, re-export or re-save it from its original app as PNG, JPEG or WebP, and drop it again. A file renamed to .png that isn't one will still fail.",
-        "**Wrong scale between views** — if one view sits visibly larger than the others, don't stretch it: use the Scale slider and X/Y offsets in More options to refit it inside its slot without distortion. Stretching changes proportions, which is exactly what a ref sheet exists to prevent.",
-        "**Missing angle** — a slot left empty stays empty on the export, labelled, on purpose. Decide whether the sheet needs that view: if yes, draw or collect it and drop it in; if no, the labelled empty slot is the honest answer.",
-        "**Your files stay yours** — the editor runs locally: no image, text or palette value is uploaded anywhere, and nothing leaves your browser. The export happens on your machine too. Consequences: your work isn't stored on a server to come back to later, so **Save project** (a .json you keep) is the way to resume a sheet across sessions — **Open project** reloads it.",
-        "**Shared or public computer** — finishing your export and closing the browser tab removes the working session from view for the next person who sits down; the same local-only rule protects you on someone else's machine."
+        "Corrupt image",
+        "Excess margins",
+        "Clipped notes",
+        "Missing detail",
+        "New revision"
       ],
       "body2": "If a fix above doesn't match what you see, the [contact form](/contact/) is monitored — describe the step you were on."
     }

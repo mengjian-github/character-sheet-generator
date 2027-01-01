@@ -2,7 +2,7 @@
   "title": "Character Sheet Generator — Free Ref Sheet Maker, No Upload",
   "description": "Character Sheet Generator turns your local art into a free 3000×2000 reference sheet. No login, no uploads, no watermark. Arrange views, swatches and notes.",
   "h1": "Character Sheet Generator",
-  "heroText": "Turn the character drawings you already have into a tidy ref sheet in one sitting. Character Sheet Generator makes a watermark-free PNG export at 3000×2000 pixels, carrying your captions, palette and notes with no editor chrome. It is free to use without signing in, and the original illustrated sample gives you a finished layout to study before you place a single file.",
+  "heroText": "Arrange drawings you already have in a character sheet generator with three layouts. Try Pip’s illustrated example, add your own views and download a PNG or an editable project from this browser.",
   "ctas": [
     {
       "label": "Start blank",
@@ -23,130 +23,194 @@
   "sections": [
     {
       "id": "tool",
-      "title": "The editor, ready to use",
-      "body": "The editor opens on a cream artboard with ink labels, subtle guides and coral actions. Choose an OC profile, a three-view turnaround or an expression sheet, then shape the layout around art you already own. The [step-by-step walkthrough](/guide/) covers the sample, the slots, the labels and the export in detail.",
+      "title": "What should your first character sheet show?",
+      "body": "A portrait tells you what your character looks like from one angle. A useful reference board also explains what another artist should keep when the pose or mood changes. If you are starting with sketches, the [step-by-step walkthrough](/guide/) takes you from a rough view list to a checked export.",
       "steps": [
         {
-          "title": "Study a real illustrated sample",
-          "body": "Try sample fills the board with an original local illustration of a cheerful, mint-haired bicycle courier in an orange raincoat. Matching front, profile and back drawings show how one outfit reads from each angle, while expression drawings, labeled color swatches and short production notes demonstrate the amount of detail a useful board can carry. Because these are vector drawings made for this page, the lines stay crisp and the styling stays coherent. Treat the sample as a visual benchmark: notice how much breathing room sits between figures and how captions identify a view without competing with the drawing itself."
+          "title": "See a completed board",
+          "body": "Choose Try sample in the character sheet generator. Pip is a courier in an orange coat. Look at the angle of the strap across the front, then find the bag from the side. The small faces give you a second kind of reference. Even as the mouth changes, the shape and placement of the features still tell you who this is. Decide which two details would do the same job for your character."
         },
         {
-          "title": "Start clean or clear the demo",
-          "body": "Start blank removes the courier drawings, sample captions, swatches and notes so your own project begins without borrowed styling. That clean slate matters when your character has a very different mood, palette or silhouette from a bright raincoat design. If you explored the demonstration first, returning to a blank board ensures no sample text survives into your client work. Before choosing art, decide which preset best suits the job: an OC profile for a broad character overview, a turnaround-focused arrangement for construction, or an expression sheet when personality and facial acting are the main subject."
+          "title": "Pick a layout around the drawing someone will use most",
+          "body": "OC profile gives the front view the largest panel. Turnaround gives the front, side and back comparable space. Expression sheet enlarges the three faces. Switch between the presets with Pip loaded. Notice how much easier a small change in the eyebrows becomes to read when the faces have the top row. You can change the emphasis of the board without preparing three sets of pictures."
         },
         {
-          "title": "Bring in local drawings",
-          "body": "Add your artwork as PNG, JPEG or WebP files into the individual view slots, either by picking files from your device or dropping them onto the places meant for them. On a desktop screen, the canvas and inspector sit beside one another so you can compare the whole board with the active caption or swatch. On narrower screens the workspace stacks vertically, keeping the artboard readable without forcing tiny desktop columns. A slot only holds what you give it, which makes missing angles obvious instead of quietly hiding them behind placeholder graphics."
+          "title": "Bring in your own artwork",
+          "body": "Save any work you want to keep before you press Start blank. The character sheet generator accepts PNG, JPEG and WebP drawings. Start with three files in front, profile and back order. The editor fills unoccupied slots in sequence. Check the filenames under the labels before you adjust anything. If an image lands in the wrong panel, clear the affected slot and add the right file while that slot is the first opening."
         },
         {
-          "title": "Fit each view cleanly",
-          "body": "Each placed picture can be fitted and repositioned within its area while preserving its original proportions, so a tall standing pose never gets squashed into a wide box. Replace a slot when you draw a stronger pass, or remove an image that no longer belongs; the surrounding labels and notes remain yours to revise. Use view labels that match what a fellow artist would look for, such as front, three-quarter or back, rather than file names full of underscores. Short, consistent labels make a model sheet easier to scan at a glance."
+          "title": "Give a name and one useful trait",
+          "body": "Try “Vale” and “Clock repairer, left-handed.” A job gives the reader a reason for a tool belt. The hand preference tells them where to put a screwdriver in the next scene. Keep the name short enough to read at a glance. Save a longer biography separately so the visual reference has room to answer drawing questions."
         },
         {
-          "title": "Name, describe and color",
-          "body": "Give the board a character name, a concise line of character traits and practical notes for anyone drawing the design later. Editable HEX swatches let you record exact hex codes beside visible color chips, which is far clearer than writing vague color words such as forest green or rust. Keep each note tied to something visible, like the fold of a hood, a boot seam or which side carries a satchel. The finished arrangement brings images, captions, palette and notes together as one readable character design reference rather than a loose pile of sketches."
+          "title": "Decide what to send",
+          "body": "Export PNG gives you a picture of the board for someone to view. Under More options, Save project gives you a JSON file with editable choices and placed artwork. Use both if you expect changes. A finished PNG can travel with a commission brief while the project stays with the person responsible for revisions."
         }
       ]
     },
     {
       "id": "how-it-works",
-      "title": "Build a clearer turnaround",
-      "body": "A strong reference board depends on choices made before layout. Consistent proportions, distinct expressions and disciplined color notes do more for another artist than a crowded page of unlabelled sketches. The [turnaround guide](/guide/) walks through head heights, template choice, expressions, traits and palette notes.",
+      "title": "Build a reference for Vale, a clock repairer",
+      "body": "Suppose a second artist has to draw Vale reaching into a tall clock and then walking out of the workshop. The key on the cuff might disappear when the hand turns. The back of the apron matters for the exit. For a closer look at matching these angles, follow the [turnaround guide](/guide/).",
       "steps": [
         {
-          "title": "Match head height and eye lines",
-          "body": "For a character turnaround, line up the top of the head and the chin across front, profile and back drawings before worrying about small costume details. When front side back views share a common vertical rhythm, a collaborator can trace where the shoulder line, belt and hem fall without guessing. Keep camera angle and lens distortion in mind too: a figure drawn from below will not line up honestly with a level side view. Correct inconsistent source sketches first if you can, or note deliberately exaggerated proportions in the board text so the next artist knows they are intentional."
+          "title": "Place the three drawings before judging size",
+          "body": "In the character sheet generator, select Turnaround and look at the feet, the top of the head and the belt. If the profile looks shorter, check whether that source file has more blank space around it. An extra strip above the head can shrink the entire drawing when the editor fits it into the panel."
         },
         {
-          "title": "Choose a blank ref sheet template for the job",
-          "body": "A blank ref sheet template is most useful when its structure matches the question someone else needs answered. Use a three-view turnaround when outfit construction, body shape and silhouette continuity decide whether the design can be drawn again. Choose an OC profile when a client also wants a small gallery of moods, accessories and written notes beside the main figure. An expression sheet earns its space when a story relies on how the face moves. Leaving one section out because the character genuinely needs nothing there is better than padding the page with repetitive art."
+          "title": "Adjust only the panel that needs work",
+          "body": "Choose Profile / Side and expand More options. Start with a small change to scale, such as 100 to 105. Try moving the drawing two units across or three up, then check the shoes again. Return the controls to their old values if the adjustment clips the toe. These are placement controls. A shoulder that was drawn too high needs a change in the original artwork."
         },
         {
-          "title": "Make expressions differ in meaning",
-          "body": "An expression sheet works best when each drawing shows a specific emotional beat rather than six slight changes to the mouth. Pick reactions your character would plausibly have in their story, such as cautious curiosity, genuine delight, irritation, embarrassment or resolve. Shift the eyebrows, eyelids, head tilt and posture together so the feeling reads even when the picture is small. Label each expression with a plain emotional word or a short story cue, and avoid overloading the board with paragraphs of dialogue that tell the viewer what the face should already communicate."
+          "title": "Use a few named colors",
+          "body": "For a quick exercise, enter #2C6B63, #E88D4D and #4484B3 in the palette field. Assign them to a teal coat, an orange strap and a blue case. The character sheet generator draws swatches from six-digit HEX values. Read the codes on the board after typing them. When two colors look similar in a small preview, the printed values still distinguish them."
         },
         {
-          "title": "Write traits artists can draw",
-          "body": "Good character traits translate personality into visible design choices. Instead of writing only brave or mysterious, connect the trait to a repeatable shape, material or habit: a squared-off raincoat hem, oversized reflective strips, a courier bag patched with hand-stitched repairs, or boots always kept immaculate despite muddy streets. Two or three precise observations give an illustrator something they can actually reproduce. Separate permanent design facts from temporary story circumstances; a rain-damp cape after a crash is a scene condition, while the asymmetric cape clasp is part of the model sheet."
+          "title": "Tell another artist which side is which",
+          "body": "Write “Brass key on Vale’s left cuff. Strap crosses from right shoulder to left hip.” Ask someone looking at the front view to point to the key. If they choose the other wrist, show the fastening more clearly in the drawing. Describing the character’s own left or right stays useful when the whole figure turns away."
         },
         {
-          "title": "Record palette and material notes together",
-          "body": "Color palette swatches become much more useful when each chip is paired with where the color goes and what surface it belongs to. A warm orange raincoat may look matte and slightly glossy only along wet creases, while mint hair needs a darker shadow note and a lighter highlight note if the style uses cel shading. Keep the number of named colors tight enough to remember, and explain recurring pairs in one short note, such as coral stitching matching the bicycle frame. This prevents a renderer or commissioning artist from inventing a new accent color for every small prop."
+          "title": "Test a second use for the same sheet",
+          "body": "Switch to Expression sheet after adding three faces. Draw Vale listening for the tick, finding the broken gear and seeing the clock run again. Keep the head angle close between the drawings. With the faces side by side in the character sheet generator, you can see whether the shift from worry to relief comes through in the eyes as well as the mouth."
+        }
+      ]
+    },
+    {
+      "id": "handoff",
+      "title": "A short review before someone else draws the next scene",
+      "body": "Use this pass when you have a working draft and need to know which detail still needs attention.",
+      "steps": [
+        {
+          "title": "Look at the sheet at message size",
+          "body": "Put the character sheet generator preview beside a small chat window. Which details disappear first? For Vale, the brass key may be hard to spot on a full figure. A short note describing it can be more useful than adding another tiny face. Check whether you can still tell the profile and back apart and whether the name is readable."
+        },
+        {
+          "title": "Check for a drawing that gives the wrong answer",
+          "body": "Cover the front panel and use the other two to sketch the apron straps. Then reveal the front. If the drawings imply two different routes for the straps, resolve that conflict in the source views. The character sheet generator makes the discrepancy visible, but choosing the correct design is still an artistic decision."
+        },
+        {
+          "title": "Set a boundary for improvisation",
+          "body": "An artist may need to know that the cuff key always stays brass, while the stitching can vary. Put that distinction in the notes. A line such as “Keep the cuff key and blue case. Change the coat fasteners to suit the pose” gives the next artist useful freedom without losing the design."
+        },
+        {
+          "title": "Confirm the review version",
+          "body": "Add a brief revision tag to your saved filenames. A pair such as vale-workshop-v2.png and vale-workshop-v2.json tells you which project produced the image under discussion. Use the same label when you ask for feedback. If a reviewer still sees the old strap, check that you both opened the same version before redrawing it."
+        }
+      ]
+    },
+    {
+      "id": "alternate-board",
+      "title": "A second example for a character with no face",
+      "body": "Suppose the comic also needs a mechanical parcel carrier. Its mood has to read through a folding handle, a set of wheels and a single signal lamp. You can still use the face panels for expressions. Treat them as three close-ups of the part that changes.",
+      "steps": [
+        {
+          "title": "Draw the resting position first",
+          "body": "Sketch a small case with a raised handle and a light on the lid. Give the wheels enough space that someone can see where they meet the pavement. Turn the case sideways in another drawing to show its depth. On the back panel, show the latch that opens when a letter arrives. These three views explain how the case works without a paragraph of instructions."
+        },
+        {
+          "title": "Show one change per close-up",
+          "body": "In the first drawing keep the handle level and the lamp dark. In the next, lift the handle towards the sound of a bicycle bell. In the last, fold it flat and light the lamp. Keep the outline of the lid the same in each view. A reader can now compare the signals without having to decide whether the whole box changed shape."
+        },
+        {
+          "title": "Find the detail that survives at a distance",
+          "body": "Switch the character sheet generator to Expression sheet. Look at the three close-ups, then reduce the size of the preview and check them again. If the bright lamp and the dark lamp look alike, give one a visible open shutter and the other a closed cover. The state of the carrier will still read in a pencil sketch."
+        },
+        {
+          "title": "Write a test for the next drawing",
+          "body": "Ask the artist to sketch the carrier waiting outside a locked door. The case must sit flat on the ground and the latch must remain shut, but the handle can point towards a noise behind it. If you can recognize the waiting pose from a tiny sketch, the designer has enough information for that scene."
+        },
+        {
+          "title": "Connect the two boards",
+          "body": "Put a drawing of the carrier next to Vale. Does its handle come up to the clock repairer’s knee or to the waist? Add a relative measurement to each project before you finish. A small note about scale can prevent a prop from changing size when the two characters finally share a panel."
         }
       ]
     },
     {
       "id": "privacy",
-      "title": "Local art stays on your device",
-      "body": "Your drawings and notes are handled inside this browser session, not sent to an art-processing service. There is no account system receiving your identity and no remote gallery quietly keeping copies of unfinished designs.",
+      "title": "What the files contain and where your drawings go",
+      "body": "The board is composed locally. You can arrange the views, inspect the result and save a file without creating an account. A local project can still contain material you would prefer to keep private.",
       "steps": [
         {
-          "title": "No upload, address bar or log trail",
-          "body": "When you choose or drop an image file, the browser reads it locally so the editor can draw it onto the artboard. The file contents are not uploaded to a server, written into the page URL, sent to analytics or recorded in server logs as artwork or notes. That design also keeps private commissions and unrevealed original characters out of third-party generation pipelines. You can read the site's written data practices in the [privacy policy](/privacy/) and its cookie rules in the [cookie notice](/cookies/), which state the same narrow handling boundary."
+          "title": "Separate your drawings from your browsing information",
+          "body": "The character sheet generator reads the picture files you choose inside the browser. Your artwork can stay on your device while you work. The [privacy policy](/privacy/) and [cookie notice](/cookies/) explain the site’s other data practices. If you are working on a commission, check which draft images you are allowed to share before sending either file."
         },
         {
-          "title": "The PNG is encoded in the browser",
-          "body": "Modern browsers expose a standard canvas export method that creates an image file directly from the pixels drawn on the page; the [MDN reference for HTMLCanvasElement.toBlob()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob) documents PNG as its required default image format. Because that encoding step happens on your device, saving your sheet does not require a remote render queue or a server receipt. Once the download starts, the resulting file is an ordinary PNG on your computer, ready to move into a client folder, portfolio archive or message thread."
+          "title": "Know what the image export captures",
+          "body": "The browser draws a single board with names, panels, labels, colors and notes. It can package that canvas as an image file, a process described in the [MDN reference for HTMLCanvasElement.toBlob()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob). The picture omits the editor controls. Check every visible note, because a message left on the board will travel with the exported picture."
         },
         {
-          "title": "Know what happens when you leave",
-          "body": "Because there is no cloud project library behind the board, closing or reloading the page is not the way to archive a design you want to keep. Export the finished PNG and store that file somewhere you control before clearing the tab. The page uses only storage behavior needed for the tool to function and sets no advertising or tracking cookies. If you are working on a shared computer, finishing your export and closing the browser tab also removes the working session from view for the next person who sits down."
+          "title": "Treat an editable project like a folder of artwork",
+          "body": "Save project stores picture data along with the view names, placement settings and text. In the character sheet generator, Open project can bring those elements back for another editing pass. Only share that JSON when the recipient needs editable material. Keep the original drawing files separately for future changes to the lines, layers or transparency."
         }
       ]
     },
     {
       "id": "guide",
-      "title": "The full guide",
-      "body": "Want the detail behind these steps? The [character sheet guide](/guide/) carries the editor walkthrough, the turnaround method and the export checks in full, so the home page stays short and the work stays documented."
+      "title": "Which views do you need for a commission?",
+      "body": "If you are unsure what to draw first, the [character sheet guide](/guide/) includes a worked board you can build with the sample character.",
+      "steps": [
+        {
+          "title": "For a portrait artist",
+          "body": "A clear face, a profile and a telling expression can answer more questions than six tiny full-body drawings. Use the character sheet generator to group those expressions together. If the character wears glasses, include a view that shows how they rest on the face and mention whether the frames can come off."
+        },
+        {
+          "title": "For a costume illustrator",
+          "body": "Show the front fastening and the way the garment closes at the back. Add a profile if a collar, shoulder piece or bag extends away from the body. A sketch of the closed coat and a note about the lining may answer the brief. Ask before investing time in a second outfit."
+        },
+        {
+          "title": "For a recurring comic character",
+          "body": "Prioritize details that artists will redraw in many panels. Check the silhouette at a small size, choose a limited palette and show a neutral pose in addition to any dramatic expression. Keep one character sheet generator project for the everyday design and save a separate revision when the story calls for a costume change."
+        }
+      ]
     },
     {
       "id": "export-checks",
-      "title": "Check the board before sharing",
-      "body": "A clean export starts with clean source files and a quick review of what a stranger will read. Use these checks to catch soft art, awkward spacing and decoding problems before the file reaches a client.",
+      "title": "Download a PNG you can actually use",
+      "body": "The full-size board measures 3000 by 2000 pixels at 100%. Choose the export size according to the job and the level of detail in your original drawings.",
       "steps": [
         {
-          "title": "Watch source resolution and transparency",
-          "body": "Scaling a small thumbnail up to fill a large view box cannot restore line weight that was never captured, so begin with your highest-resolution clean export rather than a social-media preview. Transparent PNGs work well when you want figures to sit directly on the cream background without rectangular white boxes around them. Check hair edges and wheel spokes at full size, since pale fringe pixels are easiest to spot once they sit against a warm cream artboard. If an image file is corrupt or cannot be decoded as a supported picture, remove it and re-export a fresh file from your drawing program."
+          "title": "Make a quick review image",
+          "body": "A 50% export gives 1500 by 1000 pixels. At 75%, the file is 2250 by 1500. Try one of those for a layout discussion. When you need someone to check small labels, return to 100% in the character sheet generator and examine the saved file at actual size. Larger output dimensions cannot restore line detail missing from a small drawing."
         },
         {
-          "title": "Give long captions room to breathe",
-          "body": "Long view labels, multi-word character names and detailed notes need shorter companion text around them so they do not collide visually with neighboring content. Prefer a brief label above each figure and put the explanation in the notes area, where a sentence can be read as prose. Keep capitalization consistent across every caption: mixing all-caps headers with lowercase labels makes an otherwise orderly sheet feel unfinished. After editing text, scan the margins and the spaces between drawings, because cramped labels often signal that the board is carrying more text than a visual reference needs."
+          "title": "Look for three common mistakes",
+          "body": "Inspect the top of each head and the soles of the shoes for clipping. Check that a long note ends where you intended. Compare the colors beside the name with the codes in your original art. If an eye looks soft in the full-size image, reopen that source drawing by itself. A blurred thumbnail will still look blurred after you enlarge the board."
         },
         {
-          "title": "Verify the downloaded PNG itself",
-          "body": "PNG uses lossless compression that preserves the image information exactly when the file is decoded, as explained in the [W3C PNG specification](https://w3c.github.io/png/). Open the downloaded file outside this page and view it at normal size and again at full magnification. Confirm that every drawing, caption, color chip and note you intended to include is present, and that no selection outlines, buttons or editing panels appear in the picture. If a result looks wrong in the browser, note what input you used and what result you expected, then write to us through the [contact form](/contact/) so the issue can be reproduced."
+          "title": "Check the file outside the page",
+          "body": "Open the saved PNG in an image viewer. For technical details about the format, see the [W3C PNG specification](https://w3c.github.io/png/). If a problem persists with a simple test picture, use the [contact form](/contact/) and describe the preset, source format, export size and visible problem. You can begin with a description that keeps client artwork private."
         },
         {
-          "title": "Separate reference facts from lore",
-          "body": "Writers and role-play worldbuilders sometimes arrive with pages of backstory, relationships and plot notes, but a visual board works best when every sentence helps someone draw. Keep only visual anchors in the notes block, such as handedness, scar placement, footwear height or which accessories are non-negotiable. Move biography, timeline and family history into a companion document and link that document wherever you share the board. This division also helps commissioners compare quotes cleanly, because the artist can point to specific drawn features and color values instead of interpreting several pages of prose."
+          "title": "Reopen before you put the project away",
+          "body": "Load the JSON in the character sheet generator and inspect the panel you adjusted. For the Vale example, check that Profile / Side still has its chosen scale and position. Verify the coat swatch and the note about the left cuff. Set the export percentage again when you need another PNG. Keep the working file even after the image has been approved. To confirm you have the right copy, make a small temporary edit to the character name. Check the change on the board, then open the saved project again. It should still show the earlier name. This is a useful reminder to save a new project file after a revision. If someone sends back an annotated PNG, keep it beside the JSON and work through the proposed edits in the original board."
         }
       ]
     }
   ],
   "faq": [
     {
-      "question": "Can I use an exported board for a client commission or commercial project?",
-      "answer": "Yes. The tool adds no usage fee or branding mark to your exported picture, and arranging drawings here does not transfer copyright in the artwork. You are responsible for using art you created or have permission to reproduce, including commissioned pieces whose artist licence covers reference-board sharing. Read the [terms of use](/terms/) for the site's warranty and acceptable-use boundaries."
+      "question": "Can I use the board for a client project?",
+      "answer": "Use drawings you created or have permission to share for the intended purpose. Check the [terms of use](/terms/) and any agreement with the artist before distributing a picture or editable project."
     },
     {
-      "question": "Will this tool draw missing views or invent poses from text?",
-      "answer": "No. Character Sheet Generator lays out artwork you supply; it does not generate illustrations, redraw an outfit from behind or invent facial expressions. If a view is missing from your board, draw that angle yourself or commission it from an artist, then place the finished file into the empty slot. An honest empty slot is more useful than a mismatched substitute."
+      "question": "Can the character sheet generator draw the back from one portrait?",
+      "answer": "The editor arranges the views you supply. A front drawing fills one panel. You provide any additional profile, back or expression drawings you need."
     },
     {
-      "question": "Can I co-edit a board live with a collaborator in another city?",
-      "answer": "No live shared workspace is included. The practical way to collaborate is to export a PNG and send that image to your client, writer or fellow artist through the messaging channel you already use. They can mark comments on a copy and send notes back to you. Keeping the master layout in one person's browser avoids conflicting edits and accidental overwrites."
+      "question": "Can two people work on the same design?",
+      "answer": "Pass a saved project between browsers and agree on who edits it next. Keep a separate file for each revision. The editor does not merge simultaneous changes."
     },
     {
-      "question": "Is a visual reference sheet the same thing as a tabletop game stat card?",
-      "answer": "No. This site makes an art reference board for drawing and design handoff, not a sheet of levels, hit points, dice modifiers or class abilities. It is also independent and not affiliated with any game publisher or character-brand owner mentioned elsewhere online. If you came looking for rules calculations, a game-specific tool will serve you better."
+      "question": "Is this a role-playing game stat sheet?",
+      "answer": "This is a visual design board for original characters. Put appearance notes here and keep rules, abilities and numerical statistics in your game document."
     },
     {
-      "question": "Why do my exported drawings look softer than they did in my drawing app?",
-      "answer": "The most common cause is enlarging a small raster source inside its slot: interpolation smooths edges that were already coarse at the source size. Replace the slot image with a larger export from your original canvas and compare the new file at 100 percent zoom. Also check whether fine pale lines lost contrast against the cream background rather than losing actual sharpness."
+      "question": "Why does an image fail to load?",
+      "answer": "Open the file in an image viewer first. Save a working PNG, JPEG or WebP copy and add that copy to an empty slot. Renaming a damaged file does not repair the picture."
     },
     {
-      "question": "Should I include copyrighted characters from existing franchises on a practice board?",
-      "answer": "For private study, artists often make notes about existing designs, but sharing or selling a board is different from practicing at home. Only publish or deliver material you have the right to distribute, and do not present fan work as officially endorsed artwork. For portfolio work meant to attract clients, an original character you designed avoids confusing rights holders and commissioners alike."
+      "question": "Can I replace an expression after export?",
+      "answer": "Open the saved JSON, clear the face you want to change and place its replacement. Check the view label, then save the revised project and export a fresh PNG."
     }
   ],
   "schema": {
