@@ -8,8 +8,6 @@ import { Dropzone } from "@/components/Layout";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
 import { track } from "@/lib/shipsite-events";
 
-let toolUsedSent = false;
-
 const BOARD_W = 3000;
 const BOARD_H = 2000;
 const INK = "#172622";
@@ -271,6 +269,13 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
   const nameRef = useRef<HTMLInputElement>(null);
   const exportUrlRef = useRef<string | null>(null);
   const openInputRef = useRef<HTMLInputElement>(null);
+  // One "used the tool" report per page mount, on the first real interaction.
+  const toolUsedRef = useRef(false);
+  const markToolUsed = useCallback(() => {
+    if (toolUsedRef.current) return;
+    toolUsedRef.current = true;
+    track("tool_used", { kit: false });
+  }, []);
 
   const labels = useMemo(() => Object.fromEntries(SLOT_ORDER.map((s) => [s, slotLabel(t, s)])) as Record<SlotId, string>, [t]);
   const tokens = useMemo(() => paletteText.split(/[,;\s]+/).map((p) => p.trim()).filter(Boolean).slice(0, 8), [paletteText]);
@@ -350,6 +355,7 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
       setSampleActive(false);
       setBlankTouched(false);
       setError(null);
+      markToolUsed();
     } catch {
       if (id !== revision.current) return;
       const msg = `${list[0].name}: Use a PNG, JPEG or WebP image file.`;
@@ -357,7 +363,7 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
     } finally {
       if (id === revision.current) { readingFiles.current = false; setBusy(false); }
     }
-  }, [invalidate]);
+  }, [invalidate, markToolUsed]);
 
   const trySample = useCallback(async () => {
     const id = invalidate();
@@ -372,13 +378,14 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
       setTraits("Courier · 22 · quick on her feet");
       setNotes("Waxed canvas raincoat. Green satchel on right hip. Freckles.");
       setPaletteText("#F4A259, #79D8B2, #F2D0A4, #C9301C, #165B4E");
+      markToolUsed();
       setSampleActive(true); setBlankTouched(false); setSelected("front");
     } catch {
       if (id === revision.current) setError(t.errorRead);
     } finally {
       if (id === revision.current) setBusy(false);
     }
-  }, [invalidate, t.errorRead]);
+  }, [invalidate, t.errorRead, markToolUsed]);
 
   const startBlank = useCallback(() => {
     invalidate();
@@ -426,16 +433,14 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
       a.href = url; a.download = fileName;
       document.body.appendChild(a); a.click(); a.remove();
       setStatusOverride(`Exported ${fileName} — ${w}×${h} PNG (3000×2000 artboard)`);
-      if (!toolUsedSent) { toolUsedSent = true; track("tool_used", { kit: false }); }
-      setExportDone(true);
-      if (!toolUsedSent) { toolUsedSent = true; track("tool_used", { kit: false }); }
+      markToolUsed();
       setExportDone(true);
       setBlankTouched(true);
     } catch {
       if (id !== revision.current) return;
       const msg = t.errorRead; setError(msg); setStatusOverride(msg);
     } finally { if (id === revision.current) setBusy(false); }
-  }, [busy, ready, draw, exportScale, name, t, invalidate]);
+  }, [busy, ready, draw, exportScale, name, t, invalidate, markToolUsed]);
 
   const saveProject = useCallback(() => {
     try {
@@ -451,8 +456,9 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
       a.href = url; a.download = `${slug}-project.json`;
       document.body.appendChild(a); a.click(); a.remove();
       setTimeout(() => URL.revokeObjectURL(url), 5000);
+      markToolUsed();
     } catch { setStatusOverride("Project could not be saved in this browser."); }
-  }, [preset, name, traits, notes, paletteText, placements]);
+  }, [preset, name, traits, notes, paletteText, placements, markToolUsed]);
 
   const openProject = useCallback(async (file: File) => {
     const id = invalidate();
@@ -483,12 +489,13 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
       setPaletteText(raw.paletteText.slice(0, 200));
       setPlacements(next); setSampleActive(false); setBlankTouched(false);
       setError(null); setStatusOverride(null);
+      markToolUsed();
     } catch {
       if (id === revision.current) { setError(OPEN_ERROR); setStatusOverride(OPEN_ERROR); }
     } finally {
       if (id === revision.current) setBusy(false);
     }
-  }, [invalidate]);
+  }, [invalidate, markToolUsed]);
 
   const sel = placements[selected];
   const selLabel = labels[selected];
@@ -542,19 +549,19 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
             <div className="csh-fields">
               <div className="ss-field">
                 <label htmlFor="name">{t.nameLabel}</label>
-                <input id="name" data-tool-input="name" type="text" ref={nameRef} value={name} placeholder={t.namePlaceholder} onChange={(e) => { invalidate(true); setName(e.target.value); }} />
+                <input id="name" data-tool-input="name" type="text" ref={nameRef} value={name} placeholder={t.namePlaceholder} onChange={(e) => { invalidate(true); markToolUsed(); setName(e.target.value); }} />
               </div>
               <div className="ss-field">
                 <label htmlFor="traits">{t.traitsLabel}</label>
-                <input id="traits" data-tool-input="traits" type="text" value={traits} placeholder={t.traitsPlaceholder} onChange={(e) => { invalidate(true); setTraits(e.target.value); }} />
+                <input id="traits" data-tool-input="traits" type="text" value={traits} placeholder={t.traitsPlaceholder} onChange={(e) => { invalidate(true); markToolUsed(); setTraits(e.target.value); }} />
               </div>
               <div className="ss-field">
                 <label htmlFor="notes">{t.notesLabel}</label>
-                <textarea id="notes" data-tool-input="notes" rows={2} value={notes} placeholder={t.notesPlaceholder} onChange={(e) => { invalidate(true); setNotes(e.target.value); }} />
+                <textarea id="notes" data-tool-input="notes" rows={2} value={notes} placeholder={t.notesPlaceholder} onChange={(e) => { invalidate(true); markToolUsed(); setNotes(e.target.value); }} />
               </div>
               <div className="ss-field">
                 <label htmlFor="swatches">{t.paletteLabel}</label>
-                <input id="swatches" data-tool-input="swatches" type="text" value={paletteText} aria-label={t.paletteAria} onChange={(e) => { invalidate(true); setPaletteText(e.target.value); }} />
+                <input id="swatches" data-tool-input="swatches" type="text" value={paletteText} aria-label={t.paletteAria} onChange={(e) => { invalidate(true); markToolUsed(); setPaletteText(e.target.value); }} />
               </div>
             </div>
 
@@ -568,10 +575,10 @@ export default function CharacterSheetTool({ t, initialPreset = "oc-profile" }: 
                       <div key={i} className={`csh-swatch${invalid ? " is-invalid" : ""}`}>
                         <input type="color" value={HEX_RE.test(hex) ? hex : "#cccccc"} aria-label={`${t.swatchAria} ${i + 1}`} onChange={(e) => {
                           const v = e.target.value.toUpperCase();
-                          invalidate(true); const next = [...chipList]; next[i] = v; setPaletteText(next.join(", "));
+                          invalidate(true); markToolUsed(); const next = [...chipList]; next[i] = v; setPaletteText(next.join(", "));
                         }} />
                         <input type="text" value={hex} aria-label={`${t.swatchAria} ${i + 1} hex`} onChange={(e) => {
-                          invalidate(true); const next = [...chipList]; next[i] = e.target.value.trim(); setPaletteText(next.join(", "));
+                          invalidate(true); markToolUsed(); const next = [...chipList]; next[i] = e.target.value.trim(); setPaletteText(next.join(", "));
                         }} />
                         {invalid ? <small className="csh-hex-err">{invalid}</small> : null}
                       </div>
